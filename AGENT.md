@@ -9,5 +9,6 @@ This file adds what is specific to this repo.
 - The site's pages are plain files with relative links, so they work from any folder or host.
 - The browser repo's data is fetched at build time and never committed here.
 - The conformance pages are generated; the home page and the 404 page are written by hand in `home/`.
-- `home/404.html` sends links from the old address, `/browser/spec/`, to `/spec/`.
+- `home/404.html` is the exception to relative links: GitHub Pages serves it at whatever missing path was asked for, so its links start at the root (`/vendor/…`, `/spec/`).
+- Links to the old address, `/browser/spec/`, are not redirected.
 - No pass counts in this file or the README: they live in the browser repo's committed results.
