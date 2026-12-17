@@ -1,10 +1,10 @@
 #!/bin/sh
 # Fetch the browser repo's main into tmp/browser, with only the files the site
-# is built from (see DATA in script/build), and print the last commit that
-# changed them. A second run brings the checkout up to date.
+# is built from (see DATA in script/build). A second run brings the checkout
+# up to date.
 #
-# The commit's history is fetched without file contents, so `git log` can
-# find the last commit that changed the data.
+# The history is fetched without file contents, so `script/build
+# --data-commit` can find the last commit that changed the data.
 set -e
 cd "$(dirname "$0")/.."
 
@@ -19,5 +19,3 @@ git sparse-checkout set --no-cone \
   '/Packages/*/script/bootstrap'
 git fetch --quiet origin main
 git checkout --quiet --detach origin/main
-git log -1 --format=%H -- \
-  'Packages/*/Tests/ConformanceResults' 'Packages/*/Tests/ExpectedFailures' 'Packages/*/script/bootstrap'

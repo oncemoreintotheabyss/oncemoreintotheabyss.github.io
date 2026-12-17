@@ -6,6 +6,7 @@
 # Tests/ConformanceResults/ and their expected-failure lists.
 #
 #   script/build [--browser DIR] [--out DIR]
+#   script/build --data-commit [--browser DIR]   # the last commit that changed the data
 #
 # DIR for --browser is a checkout of the browser repo (default tmp/browser,
 # where script/fetch-browser puts it); --out defaults to _site. The pages say
@@ -24,9 +25,9 @@ ROOT = File.expand_path('..', __dir__)
 
 # The paths in the browser repo the site is built from.
 DATA = [
-  'Packages/*/Tests/ConformanceResults',
-  'Packages/*/Tests/ExpectedFailures',
-  'Packages/*/script/bootstrap'
+  ':(glob)Packages/*/Tests/ConformanceResults/**',
+  ':(glob)Packages/*/Tests/ExpectedFailures/**',
+  ':(glob)Packages/*/script/bootstrap'
 ].freeze
 
 def git(*arguments, directory:)
@@ -47,9 +48,15 @@ options = { browser: File.join(ROOT, 'tmp', 'browser'), out: File.join(ROOT, '_s
 OptionParser.new do |parser|
   parser.on('--browser DIR', 'A checkout of the browser repo')
   parser.on('--out DIR', 'Write the site into DIR')
+  parser.on('--data-commit', 'Print the last commit that changed the data, and build nothing')
 end.parse!(into: options)
 browser = File.expand_path(options[:browser])
 out = File.expand_path(options[:out])
+
+if options[:'data-commit']
+  puts git('log', '-1', '--format=%H', '--', *DATA, directory: browser)
+  exit
+end
 
 folders = Dir.glob(File.join(browser, 'Packages', '*', 'Tests', 'ConformanceResults'))
 catalog = Conformance::Site::Catalog.load(results_folders: folders, root: browser)

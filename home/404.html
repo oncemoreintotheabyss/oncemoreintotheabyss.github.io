@@ -1,18 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not found</title>
-<script>
-  // The conformance site used to be at /browser/spec/.
-  if (location.pathname.startsWith("/browser/spec/")) {
-    location.replace(location.pathname.slice("/browser".length) + location.search + location.hash);
-  }
-</script>
-</head>
-<body>
-<h1>Not found</h1>
-<p><a href="/">Home</a></p>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet" />
+
+    <title>404 - not found</title>
+  </head>
+
+  <body>
+    <main class="container">
+      <div class="fs-6xl fw-lighter">404</div>
+
+      <p>Built in Swift, from the specs up.</p>
+
+      <div class="alert theme-warning my-5 d-block" role="alert">
+        <h2 class="fw-bold">⚠️ WARNING: Not for real use yet ⚠️</h2>
+        <p class="mt-4">🚧 This is pre-alpha still. Very much an under-construction work-in-progress. 🚧</p>
+      </div>
+
+      <ul class="fs-lg">
+        <li class="mb-3">📊 <a href="spec/">Spec conformance status board</a></li>
+        <li class="mb-3">🌐 <a href="https://github.com/oncemoreintotheabyss/browser">GitHub</a></li>
+      </li>
+    </main>
+  </body>
 </html>

@@ -30,7 +30,8 @@ jobs:
       - uses: ruby/setup-ruby@v1.347.0
       - id: version
         run: |
-          data=$(script/fetch-browser)
+          script/fetch-browser
+          data=$(script/build --data-commit)
           version="$data $GITHUB_SHA"
           deployed=$(curl --silent --fail https://oncemoreintotheabyss.github.io/version.txt || true)
           echo "data and site: $version; deployed: ${deployed:-nothing}"
