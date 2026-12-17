@@ -1,0 +1,11 @@
+#!/bin/sh
+# What CI runs: the linters, then the specs.
+set -e
+cd "$(dirname "$0")/.."
+
+echo "==> rubocop"
+bundle exec rubocop
+echo "==> mdl"
+git ls-files -z '*.md' | xargs -0 bundle exec mdl
+echo "==> rspec"
+script/test

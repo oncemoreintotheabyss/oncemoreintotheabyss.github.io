@@ -1,0 +1,66 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Write the site: the home page from home/, and the conformance pages under
+# spec/, from the results the browser repo's packages commit in
+# Tests/ConformanceResults/ and their expected-failure lists.
+#
+#   script/build [--browser DIR] [--out DIR]
+#
+# DIR for --browser is a checkout of the browser repo (default tmp/browser,
+# where script/fetch-browser puts it); --out defaults to _site. The pages say
+# the results are from the last commit that changed them, on that commit's date.
+#
+# Needs only Ruby's standard library.
+
+require 'fileutils'
+require 'open3'
+require 'optparse'
+require_relative '../lib/conformance/site/catalog'
+require_relative '../lib/conformance/site/pages'
+require_relative '../lib/conformance/site/suite_sources'
+
+ROOT = File.expand_path('..', __dir__)
+
+# The paths in the browser repo the site is built from.
+DATA = [
+  'Packages/*/Tests/ConformanceResults',
+  'Packages/*/Tests/ExpectedFailures',
+  'Packages/*/script/bootstrap'
+].freeze
+
+def git(*arguments, directory:)
+  output, status = Open3.capture2('git', *arguments, chdir: directory)
+  abort "git #{arguments.join(' ')} failed" unless status.success?
+
+  output.strip
+end
+
+# A link to the commit on GitHub, from the checkout's remote `origin`.
+def commit_link(full, browser:)
+  remote = git('config', '--get', 'remote.origin.url', directory: browser)
+  repository = remote.sub(/\Agit@github\.com:/, 'https://github.com/').delete_suffix('.git')
+  { url: "#{repository}/commit/#{full}", label: full[0, 7] }
+end
+
+options = { browser: File.join(ROOT, 'tmp', 'browser'), out: File.join(ROOT, '_site') }
+OptionParser.new do |parser|
+  parser.on('--browser DIR', 'A checkout of the browser repo')
+  parser.on('--out DIR', 'Write the site into DIR')
+end.parse!(into: options)
+browser = File.expand_path(options[:browser])
+out = File.expand_path(options[:out])
+
+folders = Dir.glob(File.join(browser, 'Packages', '*', 'Tests', 'ConformanceResults'))
+catalog = Conformance::Site::Catalog.load(results_folders: folders, root: browser)
+abort "No conformance results found in #{browser}." if catalog.specs.empty?
+
+commit, date = git('log', '-1', '--format=%H %cs', '--', *DATA, directory: browser).split
+FileUtils.rm_rf(out)
+FileUtils.cp_r(File.join(ROOT, 'home'), out)
+sources = Conformance::Site::SuiteSources.new(root: browser)
+Conformance::Site::Pages.new(catalog:, commit: commit_link(commit, browser:), sources:, updated: date).write(out)
+unless catalog.unplaced.empty?
+  warn "Expected-failure lists no result names, left off the site: #{catalog.unplaced.join(', ')}"
+end
+puts "Wrote #{catalog.specs.length} specs in #{catalog.areas.length} areas to #{out}/spec/"

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Run the specs.
+set -e
+cd "$(dirname "$0")/.."
+
+bundle exec rspec "$@"

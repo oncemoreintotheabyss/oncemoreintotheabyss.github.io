@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found</title>
+<script>
+  // The conformance site used to be at /browser/spec/.
+  if (location.pathname.startsWith("/browser/spec/")) {
+    location.replace(location.pathname.slice("/browser".length) + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<h1>Not found</h1>
+<p><a href="/">Home</a></p>
+</body>
+</html>

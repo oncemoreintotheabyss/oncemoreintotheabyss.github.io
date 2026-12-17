@@ -1,0 +1,6 @@
+#!/bin/sh
+# Install the gems the scripts and their specs use.
+set -e
+cd "$(dirname "$0")/.."
+
+bundle install --quiet

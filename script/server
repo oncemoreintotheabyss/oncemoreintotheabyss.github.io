@@ -1,0 +1,9 @@
+#!/bin/sh
+# Fetch the browser repo's data, build the site, and open it. The pages link
+# to each other relatively, so they work from the files, with no server.
+set -e
+cd "$(dirname "$0")/.."
+
+script/fetch-browser
+script/build
+open _site/spec/index.html
