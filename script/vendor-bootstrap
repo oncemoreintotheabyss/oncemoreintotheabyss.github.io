@@ -1,0 +1,30 @@
+#!/bin/sh
+# Vendor Bootstrap's CSS into home/vendor/bootstrap/, from the dist zip of a
+# release on GitHub, checked against its SHA-256, with Bootstrap's license.
+# No JavaScript: the site uses Bootstrap's CSS only.
+#
+#   script/vendor-bootstrap
+#
+# To upgrade, change VERSION and SHA256 (shasum -a 256 of the new zip) and run
+# it again; it replaces what is there.
+set -e
+cd "$(dirname "$0")/.."
+
+VERSION=6.0.0-alpha.2
+SHA256=42fdeae57a261e62b2d459030c65e1cd2ae7ecd0c831abaf4f2a5c138bc80cc1
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+curl --silent --show-error --fail --location --output "$work/dist.zip" \
+  "https://github.com/twbs/bootstrap/releases/download/v$VERSION/bootstrap-$VERSION-dist.zip"
+echo "$SHA256  $work/dist.zip" | shasum -a 256 --check --status
+unzip -q "$work/dist.zip" -d "$work"
+
+destination=home/vendor/bootstrap
+rm -rf "$destination"
+mkdir -p "$destination"
+cp "$work/bootstrap-$VERSION-dist/css/bootstrap.min.css" \
+  "$work/bootstrap-$VERSION-dist/css/bootstrap.min.css.map" "$destination/"
+curl --silent --show-error --fail --location --output "$destination/LICENSE.md" \
+  "https://raw.githubusercontent.com/twbs/bootstrap/v$VERSION/LICENSE"
+echo "Vendored Bootstrap $VERSION into $destination."

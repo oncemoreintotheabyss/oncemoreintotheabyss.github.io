@@ -5,7 +5,8 @@ cd "$(dirname "$0")/.."
 
 echo "==> rubocop"
 bundle exec rubocop
+# Vendored files are as upstream ships them, so they are not linted.
 echo "==> mdl"
-git ls-files -z '*.md' | xargs -0 bundle exec mdl
+git ls-files -z '*.md' ':!home/vendor/' | xargs -0 bundle exec mdl
 echo "==> rspec"
 script/test
