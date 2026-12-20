@@ -7,17 +7,30 @@
 # --data-commit` can find the last commit that changed the data.
 #
 # Also fetch w3c/browser-specs' index.json, at a pinned commit, into
-# tmp/browser-specs/index.json, for each spec's standing upstream. Changing the
+# tmp/browser-specs/index.json, for each spec's standing upstream; and the
+# web-features package, the npm tarball at a pinned version, checked against
+# its published SHA-512 and unpacked with tar into tmp/web-features, for the
+# Baseline status of each spec's features (never with Node or npm). Changing a
 # pin changes this repo, so the site is rebuilt.
 set -e
 cd "$(dirname "$0")/.."
 
 BROWSER_SPECS_COMMIT=c9d1fde1a6bfab5d137cc4868e07996e4e9eff96
+WEB_FEATURES_VERSION=3.51.0
+WEB_FEATURES_SHA512=710e6e9126b65651cef1a528835d8ae281098406700cb488f32c83fbb8a0fdfeb00c399ff0ccdb25ba634e06b43b6d8b1ae589d7f1243241f943ef1b4dd95fae
 
 mkdir -p tmp/browser-specs
 curl --silent --show-error --fail --location \
   --output tmp/browser-specs/index.json \
   "https://raw.githubusercontent.com/w3c/browser-specs/$BROWSER_SPECS_COMMIT/index.json"
+
+rm -rf tmp/web-features
+mkdir -p tmp/web-features
+curl --silent --show-error --fail --location \
+  --output tmp/web-features/web-features.tgz \
+  "https://registry.npmjs.org/web-features/-/web-features-$WEB_FEATURES_VERSION.tgz"
+echo "$WEB_FEATURES_SHA512  tmp/web-features/web-features.tgz" | shasum --algorithm 512 --check --status
+tar --extract --gzip --file tmp/web-features/web-features.tgz --directory tmp/web-features package/data.json
 
 if [ ! -d tmp/browser/.git ]; then
   git clone --quiet --filter=blob:none --no-checkout https://github.com/oncemoreintotheabyss/browser.git tmp/browser

@@ -3,6 +3,7 @@
 require 'erb'
 require 'fileutils'
 require_relative 'helpers'
+require_relative 'standing'
 
 module Conformance
   module Site
@@ -13,24 +14,15 @@ module Conformance
 
       TEMPLATES = File.join(__dir__, 'templates')
 
-      # The standings an area can be filtered by, in order, with their labels;
-      # `none` is a spec browser-specs does not list, or a row that names none.
-      STANDINGS = {
-        'good'         => 'Good standing',
-        'pending'      => 'Pending',
-        'discontinued' => 'Discontinued',
-        'none'         => 'Not in browser-specs'
-      }.freeze
-
-      attr_reader :catalog, :commit, :sources, :spec_index, :updated
+      attr_reader :catalog, :commit, :sources, :standing, :updated
 
       # `commit` is the link and label of the commit the results are from;
-      # `spec_index` is browser-specs' index, for each spec's standing.
-      def initialize(catalog:, commit:, sources:, spec_index:, updated:)
+      # `standing` is how mature each spec is upstream.
+      def initialize(catalog:, commit:, sources:, standing:, updated:)
         @catalog = catalog
         @commit = commit
         @sources = sources
-        @spec_index = spec_index
+        @standing = standing
         @updated = updated
       end
 
@@ -86,24 +78,16 @@ module Conformance
 
       def source_link(spec, node) = sources.link(suite: spec.suite, revision: spec.revision, path: node.path)
 
-      # The browser-specs entries of the specs a row names, leaving out the
-      # ones the index does not know.
-      def entries(spec) = spec.shortnames.filter_map { spec_index[it] }
-
-      # A row's standings, `none` when it has none.
-      def standings(spec)
-        found = entries(spec).map(&:standing).uniq
-        found.empty? ? ['none'] : STANDINGS.keys & found
-      end
-
-      # The standings of an area's rows, in filter order, with their labels.
-      def filters(specs)
-        found = specs.flat_map { standings(it) }
-        STANDINGS.slice(*found)
+      # The Baseline status of the web features the row's specs cover, as
+      # HTML, or nothing when they cover none.
+      def baseline(spec)
+        baseline = standing.baseline(spec)
+        baseline.empty? ? '' : %(<small class="baseline">#{h(baseline)}</small>)
       end
 
       def badges(spec)
-        entries(spec).map { %(<a class="badge #{h(it.standing)}" href="#{h(it.url)}">#{h(it.badge)}</a>) }.join(' ')
+        entries = standing.entries(spec)
+        entries.map { %(<a class="badge #{h(it.standing)}" href="#{h(it.url)}">#{h(it.badge)}</a>) }.join(' ')
       end
     end
   end

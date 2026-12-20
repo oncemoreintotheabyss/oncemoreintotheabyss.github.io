@@ -1,5 +1,5 @@
 <h1><%= page.h(area) %></h1>
-<%- filters = page.filters(specs) -%>
+<%- filters = page.standing.filters(specs) -%>
 <form class="filter">
 <span>Standing upstream:</span>
 <label><input type="radio" name="standing" value="all" checked> All</label>
@@ -12,8 +12,8 @@
 <tbody>
 <%- specs.each do |spec| -%>
 <%- tally = spec.tally -%>
-<tr data-standing="<%= page.standings(spec).join(' ') %>">
-<td><%= tally.complete? ? '✅ ' : '' %><a href="<%= spec.slug %>/"><%= page.h(spec.name) %></a><br><small><%= page.h(spec.packages.join(', ')) %></small> <%= page.badges(spec) %></td>
+<tr data-standing="<%= page.standing.standings(spec).join(' ') %>">
+<td><%= tally.complete? ? '✅ ' : '' %><a href="<%= spec.slug %>/"><%= page.h(spec.name) %></a><br><small><%= page.h(spec.packages.join(', ')) %></small> <%= page.badges(spec) %> <%= page.baseline(spec) %></td>
 <td class="number"><%= page.thousands(tally.passing) %></td>
 <td class="number"><%= page.upstream_label(tally) %></td>
 <td class="size"><%= page.bar(tally) %></td>

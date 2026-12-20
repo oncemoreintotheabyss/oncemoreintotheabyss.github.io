@@ -5,14 +5,17 @@
 # spec/, from the results the browser repo's packages commit in
 # Tests/ConformanceResults/ and their expected-failure lists.
 #
-#   script/build [--browser DIR] [--specs FILE] [--out DIR]
+#   script/build [--browser DIR] [--specs FILE] [--features FILE] [--out DIR]
 #   script/build --data-commit [--browser DIR]   # the last commit that changed the data
 #
 # DIR for --browser is a checkout of the browser repo (default tmp/browser,
 # where script/fetch-browser puts it); FILE for --specs is w3c/browser-specs'
 # index.json (default tmp/browser-specs/index.json, also fetched there), for
-# each spec's standing upstream; --out defaults to _site. The pages say the
-# results are from the last commit that changed them, on that commit's date.
+# each spec's standing upstream; FILE for --features is the web-features
+# package's data.json (default tmp/web-features/package/data.json, also
+# fetched there), for the Baseline status of each spec's features; --out
+# defaults to _site. The pages say the results are from the last commit that
+# changed them, on that commit's date.
 #
 # Needs only Ruby's standard library.
 
@@ -22,7 +25,9 @@ require 'optparse'
 require_relative '../lib/conformance/site/catalog'
 require_relative '../lib/conformance/site/pages'
 require_relative '../lib/conformance/site/suite_sources'
+require_relative '../lib/conformance/site/standing'
 require_relative '../lib/conformance/spec_index'
+require_relative '../lib/conformance/web_features'
 
 ROOT = File.expand_path('..', __dir__)
 
@@ -48,19 +53,22 @@ def commit_link(full, browser:)
 end
 
 options = {
-  browser: File.join(ROOT, 'tmp', 'browser'),
-  out:     File.join(ROOT, '_site'),
-  specs:   File.join(ROOT, 'tmp', 'browser-specs', 'index.json')
+  browser:  File.join(ROOT, 'tmp', 'browser'),
+  features: File.join(ROOT, 'tmp', 'web-features', 'package', 'data.json'),
+  out:      File.join(ROOT, '_site'),
+  specs:    File.join(ROOT, 'tmp', 'browser-specs', 'index.json')
 }
 OptionParser.new do |parser|
   parser.on('--browser DIR', 'A checkout of the browser repo')
   parser.on('--specs FILE', "w3c/browser-specs' index.json")
+  parser.on('--features FILE', "The web-features package's data.json")
   parser.on('--out DIR', 'Write the site into DIR')
   parser.on('--data-commit', 'Print the last commit that changed the data, and build nothing')
 end.parse!(into: options)
 browser = File.expand_path(options[:browser])
 out = File.expand_path(options[:out])
 specs = File.expand_path(options[:specs])
+features = File.expand_path(options[:features])
 
 if options[:'data-commit']
   puts git('log', '-1', '--format=%H', '--', *DATA, directory: browser)
@@ -71,13 +79,16 @@ folders = Dir.glob(File.join(browser, 'Packages', '*', 'Tests', 'ConformanceResu
 catalog = Conformance::Site::Catalog.load(results_folders: folders, root: browser)
 abort "No conformance results found in #{browser}." if catalog.specs.empty?
 abort "No browser-specs index at #{specs}: run script/fetch-browser." unless File.exist?(specs)
+abort "No web-features data at #{features}: run script/fetch-browser." unless File.exist?(features)
 
 commit, date = git('log', '-1', '--format=%H %cs', '--', *DATA, directory: browser).split
 FileUtils.rm_rf(out)
 FileUtils.cp_r(File.join(ROOT, 'home'), out)
 sources = Conformance::Site::SuiteSources.new(root: browser)
 spec_index = Conformance::SpecIndex.read(specs)
-Conformance::Site::Pages.new(catalog:, commit: commit_link(commit, browser:), sources:, spec_index:,
+web_features = Conformance::WebFeatures.read(features)
+standing = Conformance::Site::Standing.new(spec_index:, web_features:)
+Conformance::Site::Pages.new(catalog:, commit: commit_link(commit, browser:), sources:, standing:,
                              updated: date).write(out)
 unless catalog.unplaced.empty?
   warn "Expected-failure lists no result names, left off the site: #{catalog.unplaced.join(', ')}"
