@@ -123,6 +123,14 @@ RSpec.describe Conformance::Site::Pages do
     expect(page('networking/wpt-fetch')).to include("href=\"#{link}\"")
   end
 
+  it 'lists each file’s support decisions, linking where each was decided' do
+    link = '<a href="https://github.com/example/browser/issues/1141">https://github.com/example/browser/issues/1141</a>'
+
+    expect(page('networking/wpt-fetch')).to include(
+      'Supported ahead of the standard: fetches a FLAC file', link, 'Not supported: fetches over a retired protocol'
+    )
+  end
+
   it 'lists each file’s failing tests by name' do
     expect(page('networking/wpt-fetch')).to include('<li>redirect follows a 301</li>')
   end
