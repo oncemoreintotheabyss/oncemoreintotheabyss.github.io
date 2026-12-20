@@ -13,13 +13,24 @@ module Conformance
 
       TEMPLATES = File.join(__dir__, 'templates')
 
-      attr_reader :catalog, :commit, :sources, :updated
+      # The standings an area can be filtered by, in order, with their labels;
+      # `none` is a spec browser-specs does not list, or a row that names none.
+      STANDINGS = {
+        'good'         => 'Good standing',
+        'pending'      => 'Pending',
+        'discontinued' => 'Discontinued',
+        'none'         => 'Not in browser-specs'
+      }.freeze
 
-      # `commit` is the link and label of the commit the results are from.
-      def initialize(catalog:, commit:, sources:, updated:)
+      attr_reader :catalog, :commit, :sources, :spec_index, :updated
+
+      # `commit` is the link and label of the commit the results are from;
+      # `spec_index` is browser-specs' index, for each spec's standing.
+      def initialize(catalog:, commit:, sources:, spec_index:, updated:)
         @catalog = catalog
         @commit = commit
         @sources = sources
+        @spec_index = spec_index
         @updated = updated
       end
 
@@ -74,6 +85,26 @@ module Conformance
       def suite_link(spec) = sources.suite_link(suite: spec.suite, revision: spec.revision)
 
       def source_link(spec, node) = sources.link(suite: spec.suite, revision: spec.revision, path: node.path)
+
+      # The browser-specs entries of the specs a row names, leaving out the
+      # ones the index does not know.
+      def entries(spec) = spec.shortnames.filter_map { spec_index[it] }
+
+      # A row's standings, `none` when it has none.
+      def standings(spec)
+        found = entries(spec).map(&:standing).uniq
+        found.empty? ? ['none'] : STANDINGS.keys & found
+      end
+
+      # The standings of an area's rows, in filter order, with their labels.
+      def filters(specs)
+        found = specs.flat_map { standings(it) }
+        STANDINGS.slice(*found)
+      end
+
+      def badges(spec)
+        entries(spec).map { %(<a class="badge #{h(it.standing)}" href="#{h(it.url)}">#{h(it.badge)}</a>) }.join(' ')
+      end
     end
   end
 end
