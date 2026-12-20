@@ -42,6 +42,14 @@ module Conformance
          tally.known ? [] : ['more upstream, not counted yet']].flatten.join(' · ')
       end
 
+      # How much of the standard alone passes, and how many tests that leaves out.
+      def standard_summary(tally)
+        beyond = tally.beyond
+        left_out = beyond.passing + beyond.failing + beyond.not_run
+        tests = left_out == 1 ? 'test or proposal' : 'tests and proposals'
+        "#{percent(tally.standard)} of the standard alone, leaving out #{thousands(left_out)} tentative #{tests}"
+      end
+
       def upstream_label(tally) = tally.known ? thousands(tally.upstream) : "≥ #{thousands(tally.upstream)}"
 
       def anchor(path) = path.empty? ? 'top' : Site.slug(path)

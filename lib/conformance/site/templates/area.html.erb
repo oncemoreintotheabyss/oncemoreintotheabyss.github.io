@@ -8,7 +8,7 @@
 <%- end -%>
 </form>
 <table class="specs">
-<thead><tr><th>Spec</th><th class="number">Passing</th><th class="number">Upstream</th><th class="size">Status</th></tr></thead>
+<thead><tr><th>Spec</th><th class="number">Passing</th><th class="number">Upstream</th><th class="number">Standard</th><th class="size">Status</th></tr></thead>
 <tbody>
 <%- specs.each do |spec| -%>
 <%- tally = spec.tally -%>
@@ -16,6 +16,7 @@
 <td><%= tally.complete? ? '✅ ' : '' %><a href="<%= spec.slug %>/"><%= page.h(spec.name) %></a><br><small><%= page.h(spec.packages.join(', ')) %></small> <%= page.badges(spec) %> <%= page.baseline(spec) %></td>
 <td class="number"><%= page.thousands(tally.passing) %></td>
 <td class="number"><%= page.upstream_label(tally) %></td>
+<td class="number"><%= page.percent(tally.standard) %></td>
 <td class="size"><%= page.bar(tally) %></td>
 </tr>
 <%- end -%>

@@ -55,6 +55,28 @@ RSpec.describe Conformance::Result do
       expect([result.spec, result.to_data['spec']]).to eq(%w[url url])
     end
 
+    it 'reads the counts of the tests whose standing differs from the spec’s, and writes them back' do
+      result = described_class.read(File.join(fixtures, 'standings/tentative.json'))
+
+      expect([result.standings, result.to_data['standings']['tentative']]).to eq(
+        [{ 'proposal'  => { passing: 1, total: 1, upstream_total: 1 },
+           'tentative' => { passing: 2, total: 3, upstream_total: 4 } },
+         { 'passing' => 2, 'total' => 3, 'upstreamTotal' => 4 }]
+      )
+    end
+
+    it 'reads a result without standings as having none, and writes none back' do
+      result = described_class.read(File.join(fixtures, 'ported/setters-a.json'))
+
+      expect([result.standings, result.to_data.key?('standings')]).to eq([{}, false])
+    end
+
+    it 'rejects standings that count more than the result does' do
+      path = File.join(fixtures, 'invalid/standings-over-total.json')
+
+      expect { described_class.read(path) }.to raise_error(Conformance::InvalidResult, /standings/)
+    end
+
     it 'reads a result without a spec as naming none, and writes none back' do
       result = described_class.read(File.join(fixtures, 'ported/setters-a.json'))
 

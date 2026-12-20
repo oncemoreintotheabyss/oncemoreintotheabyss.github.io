@@ -1,0 +1,29 @@
+{
+  "area" : "Networking",
+  "errors" : 0,
+  "expectedFailures" : 2,
+  "name" : "wpt fetch",
+  "package" : "Fetch",
+  "passing" : 8,
+  "path" : "fetch/api",
+  "revision" : "81d7e265a21b36ca4e752e6359d2024d8fffba78",
+  "skipReasons" : {
+    "needs scripting" : 2
+  },
+  "skipped" : 2,
+  "standings" : {
+    "proposal" : {
+      "passing" : 1,
+      "total" : 1,
+      "upstreamTotal" : 1
+    },
+    "tentative" : {
+      "passing" : 2,
+      "total" : 3,
+      "upstreamTotal" : 4
+    }
+  },
+  "suite" : "wpt",
+  "total" : 10,
+  "upstreamTotal" : 12
+}
