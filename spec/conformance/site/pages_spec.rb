@@ -45,6 +45,24 @@ RSpec.describe Conformance::Site::Pages do
     expect(page('.')).to include('<span class="percent">41%</span>', '<span class="percent">96%</span>')
   end
 
+  it 'gives each area the share of its standards’ own tests passing, without tentative tests and proposals' do
+    expect(page('.')).to include('<td class="number">37%</td>')
+  end
+
+  it 'gives each spec the share of the standard’s own tests passing' do
+    expect(page('networking')).to include('<td class="number">60%</td>')
+  end
+
+  it 'says on a spec’s page how much of the standard alone passes, when tests were left out for it' do
+    summary = '60% of the standard alone, leaving out 1 tentative test or proposal'
+
+    expect(page('networking/wpt-fetch')).to include(summary)
+  end
+
+  it 'says nothing of the standard alone on a spec page that leaves nothing out' do
+    expect(page('networking/wpt-referrer-policy')).not_to include('standard alone')
+  end
+
   it 'marks a finished spec with a check before its name' do
     expect(page('html')).to include('<td>✅ <a href="html5lib-tree/">html5lib tree</a>')
   end

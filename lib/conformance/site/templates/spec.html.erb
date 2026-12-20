@@ -1,6 +1,9 @@
 <%- tally = spec.tally -%>
 <h1><%= page.h(spec.name) %></h1>
 <p class="lede"><%= page.h(page.summary(tally)) %>.<br>
+<%- if tally.beyond_standard? -%>
+<%= page.h(page.standard_summary(tally)) %>.<br>
+<%- end -%>
 <%- badges = page.badges(spec) -%>
 <%- unless badges.empty? -%>
 Standing upstream: <%= badges %> <%= page.baseline(spec) %><br>
