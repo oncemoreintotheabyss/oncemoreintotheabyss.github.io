@@ -9,12 +9,13 @@ module Conformance
     # packages that run the same file each add a result, and they add up, as in
     # the report. Its children are the folders and files below it.
     class Node
-      attr_reader :children, :failing_names, :name, :path, :results
+      attr_reader :children, :decisions, :failing_names, :name, :path, :results
 
       def initialize(name:, path:)
         @name = name
         @path = path
         @children = {}
+        @decisions = []
         @failing_names = []
         @results = []
       end

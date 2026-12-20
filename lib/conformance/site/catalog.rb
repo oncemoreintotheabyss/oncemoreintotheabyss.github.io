@@ -3,6 +3,7 @@
 require_relative '../result'
 require_relative 'expected_failures'
 require_relative 'spec'
+require_relative 'support_decisions'
 
 module Conformance
   module Site
@@ -21,6 +22,7 @@ module Conformance
         @unplaced = []
         results.each { spec_for(it).add(it) }
         place_expected_failures(root)
+        place_support_decisions(root)
       end
 
       def areas = specs.values.group_by(&:area).sort.to_h
@@ -39,6 +41,16 @@ module Conformance
 
           own = specs.values.select { it.packages.include?(package) }
           ExpectedFailures.new(folder:).place(own).each_key { @unplaced << "#{package}/#{it}" }
+        end
+      end
+
+      def place_support_decisions(root)
+        specs.values.flat_map(&:packages).uniq.each do |package|
+          folder = File.join(root, 'Packages', package, 'Tests', 'SupportDecisions')
+          next unless Dir.exist?(folder)
+
+          own = specs.values.select { it.packages.include?(package) }
+          SupportDecisions.new(folder:).place(own, package:)
         end
       end
     end

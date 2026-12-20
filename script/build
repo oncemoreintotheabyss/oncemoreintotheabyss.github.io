@@ -35,6 +35,7 @@ ROOT = File.expand_path('..', __dir__)
 DATA = [
   ':(glob)Packages/*/Tests/ConformanceResults/**',
   ':(glob)Packages/*/Tests/ExpectedFailures/**',
+  ':(glob)Packages/*/Tests/SupportDecisions/**',
   ':(glob)Packages/*/script/bootstrap'
 ].freeze
 

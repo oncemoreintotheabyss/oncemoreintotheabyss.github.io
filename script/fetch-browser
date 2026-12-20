@@ -39,6 +39,7 @@ cd tmp/browser
 git sparse-checkout set --no-cone \
   '/Packages/*/Tests/ConformanceResults/' \
   '/Packages/*/Tests/ExpectedFailures/' \
+  '/Packages/*/Tests/SupportDecisions/' \
   '/Packages/*/script/bootstrap'
 git fetch --quiet origin main
 git checkout --quiet --detach origin/main

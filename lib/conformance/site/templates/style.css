@@ -75,3 +75,4 @@ main:has(.filter [value="none"]:checked) tr[data-standing]:not([data-standing~="
 .tree .inside { margin-left: 1.1rem; border-left: 1px solid var(--line); padding-left: 0.8rem; }
 ul.failing { margin: 0.2rem 0 0.5rem; padding-left: 1.2rem; font-family: ui-monospace, Menlo, monospace; font-size: 0.8rem; }
 ul.failing li::marker { color: var(--failing); }
+ul.decisions { margin: 0.2rem 0 0.5rem; padding-left: 1.2rem; font-size: 0.8rem; color: var(--muted); }

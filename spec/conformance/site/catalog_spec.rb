@@ -46,6 +46,13 @@ RSpec.describe Conformance::Site::Catalog do
       .to eq(['redirect follows a 301', 'redirect follows a 302'])
   end
 
+  it 'places each package’s support decisions on the file they are for' do
+    decisions = spec('wpt fetch').root.descend('fetch/api/one.any.js').decisions
+
+    expect(decisions.map { [it.id, it.supported] })
+      .to eq([['fetches a FLAC file', true], ['fetches over a retired protocol', false]])
+  end
+
   it 'leaves out the lists that name no result' do
     expect(catalog.unplaced).to eq(['Beta/round-trip/tests1.dat'])
   end

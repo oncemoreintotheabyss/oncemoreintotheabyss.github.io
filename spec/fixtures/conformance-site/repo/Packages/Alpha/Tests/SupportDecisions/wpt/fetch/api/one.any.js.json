@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fetches a FLAC file",
+    "supported": true,
+    "decision": "https://github.com/example/browser/issues/1141, ahead of the standard"
+  },
+  {
+    "id": "fetches over a retired protocol",
+    "supported": false,
+    "decision": "https://github.com/example/browser/issues/2"
+  }
+]

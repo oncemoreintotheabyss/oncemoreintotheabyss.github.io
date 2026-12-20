@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require 'erb'
+require 'uri'
 require_relative '../count'
 
 module Conformance
@@ -8,6 +9,21 @@ module Conformance
     # What the templates call: escaping, numbers, and status bars.
     module Helpers
       def h(text) = ERB::Util.html_escape(text)
+
+      # The text, escaped, with each web address in it a link. An address ends
+      # at a space, and punctuation after it (`,` `.` `;` `:` `)`) is not part of it.
+      def linked(text) = text.split(/(\s+)/).map { linked_word(it) }.join
+
+      def linked_word(word)
+        lead = word.start_with?('(') ? '(' : ''
+        rest = word.delete_prefix(lead)
+        address = rest.sub(/[,.;:)]+\z/, '')
+        return h(word) unless %w[http https].include?(URI.parse(address).scheme)
+
+        %(#{lead}<a href="#{h(address)}">#{h(address)}</a>#{h(rest.delete_prefix(address))})
+      rescue URI::InvalidURIError
+        h(word)
+      end
 
       def thousands(number) = Conformance.thousands(number)
 
