@@ -11,7 +11,7 @@ It deploys only when the data or this repo changed since the last deployment.
 ## Scripts
 
 - `script/bootstrap`: install the gems.
-- `script/fetch-browser`: fetch the browser repo's data into `tmp/browser`.
+- `script/fetch-browser`: fetch the browser repo's data into `tmp/browser`, and w3c/browser-specs' index, for each spec's standing upstream, into `tmp/browser-specs`.
 - `script/build`: build the site into `_site`.
 - `script/server`: fetch, build, and open the site.
 - `script/test`: run the specs.

@@ -4,6 +4,7 @@ require 'tmpdir'
 require_relative '../../../lib/conformance/site/catalog'
 require_relative '../../../lib/conformance/site/pages'
 require_relative '../../../lib/conformance/site/suite_sources'
+require_relative '../../../lib/conformance/spec_index'
 
 RSpec.describe Conformance::Site::Pages do
   let(:folder) { Dir.mktmpdir }
@@ -15,7 +16,8 @@ RSpec.describe Conformance::Site::Pages do
     catalog = Conformance::Site::Catalog.load(results_folders: [File.join(fixtures, 'results')], root: repo)
     commit = { url: 'https://github.com/example/browser/commit/0123abcdef', label: '0123abc' }
     sources = Conformance::Site::SuiteSources.new(root: repo)
-    described_class.new(catalog:, commit:, sources:, updated: '2026-12-10').write(folder)
+    spec_index = Conformance::SpecIndex.read(File.expand_path('../../fixtures/browser-specs/index.json', __dir__))
+    described_class.new(catalog:, commit:, sources:, spec_index:, updated: '2026-12-10').write(folder)
   end
 
   after { FileUtils.remove_entry(folder) }
@@ -52,6 +54,31 @@ RSpec.describe Conformance::Site::Pages do
     css = page('css')
 
     expect(css.index('css small')).to be < css.index('css big')
+  end
+
+  it 'badges each spec on its area page with its status upstream, linked to the spec' do
+    badge = '<a class="badge good" href="https://fetch.spec.whatwg.org/">WHATWG Living Standard</a>'
+
+    expect(page('networking')).to include(badge)
+  end
+
+  it 'says so in the badge of a spec not in good standing' do
+    expect(page('css')).to include('W3C Unofficial Proposal Draft (pending)</a>')
+  end
+
+  it 'gives each row of an area its standing, or none when browser-specs has no spec for it' do
+    expect(page('css')).to include('<tr data-standing="pending">', '<tr data-standing="none">')
+  end
+
+  it 'filters an area’s specs by the standings it has' do
+    css = page('css')
+
+    expect([css.include?('value="pending"'), css.include?('value="none"'), css.include?('value="discontinued"')])
+      .to eq([true, true, false])
+  end
+
+  it 'badges a spec on its own page' do
+    expect(page('networking/wpt-referrer-policy')).to include('W3C Candidate Recommendation Snapshot</a>')
   end
 
   it 'links each file to its upstream source' do

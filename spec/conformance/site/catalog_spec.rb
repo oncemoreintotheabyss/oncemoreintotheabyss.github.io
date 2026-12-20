@@ -37,6 +37,10 @@ RSpec.describe Conformance::Site::Catalog do
     expect(spec('html5lib tree').packages).to eq(%w[Alpha Gamma])
   end
 
+  it 'names the browser-specs shortnames its results give, none when they give none' do
+    expect([spec('wpt fetch').shortnames, spec('html5lib tree').shortnames]).to eq([['fetch'], []])
+  end
+
   it 'places each package’s expected-failure lists on its specs' do
     expect(spec('wpt fetch').root.descend('fetch/api/one.any.js').failing_names)
       .to eq(['redirect follows a 301', 'redirect follows a 302'])

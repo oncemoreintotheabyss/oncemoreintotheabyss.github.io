@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://drafts.csswg.org/css-conditional-values-1/",
+    "shortname": "css-conditional-values-1",
+    "title": "CSS Conditional Values Module Level 1",
+    "organization": "W3C",
+    "standing": "pending",
+    "nightly": {
+      "url": "https://drafts.csswg.org/css-conditional-values-1/",
+      "status": "Unofficial Proposal Draft"
+    }
+  },
+  {
+    "url": "https://fetch.spec.whatwg.org/",
+    "shortname": "fetch",
+    "title": "Fetch",
+    "organization": "WHATWG",
+    "standing": "good",
+    "nightly": {
+      "url": "https://fetch.spec.whatwg.org/",
+      "status": "Living Standard"
+    }
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/draft-cutler-httpbis-partitioned-cookies",
+    "shortname": "partitioned-cookies",
+    "title": "Cookies Having Independent Partitioned State specification",
+    "organization": "IETF",
+    "standing": "discontinued"
+  },
+  {
+    "url": "https://www.w3.org/TR/referrer-policy/",
+    "shortname": "referrer-policy",
+    "title": "Referrer Policy",
+    "organization": "W3C",
+    "standing": "good",
+    "release": {
+      "url": "https://www.w3.org/TR/referrer-policy/",
+      "status": "Candidate Recommendation Snapshot"
+    },
+    "nightly": {
+      "url": "https://w3c.github.io/webappsec-referrer-policy/",
+      "status": "Editor's Draft"
+    }
+  }
+]

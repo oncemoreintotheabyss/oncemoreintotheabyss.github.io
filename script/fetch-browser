@@ -5,11 +5,21 @@
 #
 # The history is fetched without file contents, so `script/build
 # --data-commit` can find the last commit that changed the data.
+#
+# Also fetch w3c/browser-specs' index.json, at a pinned commit, into
+# tmp/browser-specs/index.json, for each spec's standing upstream. Changing the
+# pin changes this repo, so the site is rebuilt.
 set -e
 cd "$(dirname "$0")/.."
 
+BROWSER_SPECS_COMMIT=c9d1fde1a6bfab5d137cc4868e07996e4e9eff96
+
+mkdir -p tmp/browser-specs
+curl --silent --show-error --fail --location \
+  --output tmp/browser-specs/index.json \
+  "https://raw.githubusercontent.com/w3c/browser-specs/$BROWSER_SPECS_COMMIT/index.json"
+
 if [ ! -d tmp/browser/.git ]; then
-  mkdir -p tmp
   git clone --quiet --filter=blob:none --no-checkout https://github.com/oncemoreintotheabyss/browser.git tmp/browser
 fi
 cd tmp/browser

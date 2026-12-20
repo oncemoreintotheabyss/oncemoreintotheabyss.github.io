@@ -6,6 +6,7 @@
   "passing": 0,
   "path": "referrer-policy/a.html",
   "revision": "81d7e265a21b36ca4e752e6359d2024d8fffba78",
+  "spec": "referrer-policy",
   "suite": "wpt",
   "total": 0,
   "upstreamTotal": 6
