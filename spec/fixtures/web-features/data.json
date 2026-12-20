@@ -1,0 +1,44 @@
+{
+  "browsers": {},
+  "groups": {},
+  "snapshots": {},
+  "features": {
+    "abortable-fetch": {
+      "kind": "feature",
+      "name": "Abortable fetch",
+      "spec": ["https://fetch.spec.whatwg.org/#ref-for-dom-request-signal%E2%91%A1"],
+      "status": { "baseline": "high" }
+    },
+    "fetch-later": {
+      "kind": "feature",
+      "name": "fetchLater()",
+      "spec": ["https://whatpr.org/fetch/1647.html#dom-window-fetchlater"],
+      "status": { "baseline": false }
+    },
+    "fetch-priority": {
+      "kind": "feature",
+      "name": "Fetch priority",
+      "spec": ["https://fetch.spec.whatwg.org/#request-priority"],
+      "status": { "baseline": "low" }
+    },
+    "keepalive-fetch": {
+      "kind": "feature",
+      "name": "Keepalive fetch",
+      "spec": "https://fetch.spec.whatwg.org/#request-keepalive-flag",
+      "status": { "baseline": false },
+      "discouraged": {
+        "according_to": ["https://example.com/discouraged"]
+      }
+    },
+    "old-fetch-name": {
+      "kind": "moved",
+      "redirect_target": "abortable-fetch"
+    },
+    "referrer-policy": {
+      "kind": "feature",
+      "name": "Referrer policy",
+      "spec": ["https://w3c.github.io/webappsec-referrer-policy/#referrer-policies"],
+      "status": { "baseline": "high" }
+    }
+  }
+}

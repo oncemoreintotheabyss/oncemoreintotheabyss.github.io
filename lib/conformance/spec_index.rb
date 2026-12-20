@@ -7,9 +7,10 @@ module Conformance
   # which script/fetch-browser fetches at a pinned commit. A result names its
   # spec by its shortname.
   class SpecIndex
-    # One spec of the index: who publishes it, its latest status, and its
-    # standing (good, pending, or discontinued).
-    Entry = Data.define(:organization, :status, :standing, :url) do
+    # One spec of the index: who publishes it, its latest status, its
+    # standing (good, pending, or discontinued), its address, and every
+    # address it is published at.
+    Entry = Data.define(:organization, :status, :standing, :url, :urls) do
       # "W3C Working Draft", with the standing after it unless it is good.
       def badge
         badge = [organization, status].compact.join(' ')
@@ -29,7 +30,15 @@ module Conformance
       return nil unless entry
 
       status = entry.dig('release', 'status') || entry.dig('nightly', 'status')
-      Entry.new(organization: entry['organization'], status:, standing: entry['standing'], url: entry['url'])
+      Entry.new(organization: entry['organization'], status:, standing: entry['standing'], url: entry['url'],
+                urls: urls(entry))
+    end
+
+    private
+
+    def urls(entry)
+      nightly = entry['nightly'] || {}
+      [entry['url'], entry.dig('release', 'url'), nightly['url'], *nightly['alternateUrls']].compact.uniq
     end
   end
 end

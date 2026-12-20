@@ -23,4 +23,9 @@ RSpec.describe Conformance::SpecIndex do
   it 'links to the spec' do
     expect(index['fetch'].url).to eq('https://fetch.spec.whatwg.org/')
   end
+
+  it 'gives every address the spec is published at, released and nightly' do
+    expect(index['referrer-policy'].urls)
+      .to eq(['https://www.w3.org/TR/referrer-policy/', 'https://w3c.github.io/webappsec-referrer-policy/'])
+  end
 end
