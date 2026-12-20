@@ -5,6 +5,7 @@ require_relative '../../../lib/conformance/site/catalog'
 require_relative '../../../lib/conformance/site/pages'
 require_relative '../../../lib/conformance/site/suite_sources'
 require_relative '../../../lib/conformance/spec_index'
+require_relative '../../../lib/conformance/web_features'
 
 RSpec.describe Conformance::Site::Pages do
   let(:folder) { Dir.mktmpdir }
@@ -17,7 +18,9 @@ RSpec.describe Conformance::Site::Pages do
     commit = { url: 'https://github.com/example/browser/commit/0123abcdef', label: '0123abc' }
     sources = Conformance::Site::SuiteSources.new(root: repo)
     spec_index = Conformance::SpecIndex.read(File.expand_path('../../fixtures/browser-specs/index.json', __dir__))
-    described_class.new(catalog:, commit:, sources:, spec_index:, updated: '2026-12-10').write(folder)
+    web_features = Conformance::WebFeatures.read(File.expand_path('../../fixtures/web-features/data.json', __dir__))
+    standing = Conformance::Site::Standing.new(spec_index:, web_features:)
+    described_class.new(catalog:, commit:, sources:, standing:, updated: '2026-12-10').write(folder)
   end
 
   after { FileUtils.remove_entry(folder) }
@@ -75,6 +78,20 @@ RSpec.describe Conformance::Site::Pages do
 
     expect([css.include?('value="pending"'), css.include?('value="none"'), css.include?('value="discontinued"')])
       .to eq([true, true, false])
+  end
+
+  it 'gives each spec’s Baseline status beside its badge, from the web features it covers' do
+    baseline = '<small class="baseline">Baseline: 1 widely available, 1 newly available, 1 limited · 1 discouraged'
+
+    expect(page('networking')).to include(baseline)
+  end
+
+  it 'gives no Baseline status for a spec that covers no web feature' do
+    expect(page('css')).not_to include('class="baseline"')
+  end
+
+  it 'gives a spec’s Baseline status on its own page' do
+    expect(page('networking/wpt-referrer-policy')).to include('Baseline: 1 widely available')
   end
 
   it 'badges a spec on its own page' do

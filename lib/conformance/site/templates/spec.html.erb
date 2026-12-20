@@ -3,7 +3,7 @@
 <p class="lede"><%= page.h(page.summary(tally)) %>.<br>
 <%- badges = page.badges(spec) -%>
 <%- unless badges.empty? -%>
-Standing upstream: <%= badges %><br>
+Standing upstream: <%= badges %> <%= page.baseline(spec) %><br>
 <%- end -%>
 <%- suite_link = page.suite_link(spec) -%>
 Suite <%- if suite_link -%><a href="<%= page.h(suite_link) %>"><code><%= page.h(spec.suite) %></code> at <code><%= page.h(spec.revision[0, 7]) %></code></a><%- else -%><code><%= page.h(spec.suite) %></code> at <code><%= page.h(spec.revision[0, 7]) %></code><%- end -%> · run by <%= page.h(spec.packages.join(', ')) %>.</p>
