@@ -26,6 +26,31 @@ RSpec.describe Conformance::Site::Tally do
     end
   end
 
+  describe '#standard' do
+    let(:standings) do
+      file = File.expand_path('../../fixtures/conformance/standings/tentative.json', __dir__)
+      described_class.of(Conformance::Result.read(file))
+    end
+
+    it 'leaves out the tests whose standing differs from the spec’s: tentative ones and proposals' do
+      expect(standings.standard).to have_attributes(passing: 5, failing: 1, not_run: 1, known: true)
+    end
+
+    it 'is the whole tally when no test’s standing differs' do
+      expect(tally('Alpha/wpt-fetch-one.json').standard).to eq(tally('Alpha/wpt-fetch-one.json'))
+    end
+
+    it 'adds up' do
+      sum = standings + tally('Alpha/wpt-fetch-one.json')
+
+      expect(sum.standard).to have_attributes(passing: 8, failing: 3, not_run: 3)
+    end
+
+    it 'says whether any test was left out' do
+      expect([standings.beyond_standard?, tally('Alpha/wpt-fetch-one.json').beyond_standard?]).to eq([true, false])
+    end
+  end
+
   describe '#share' do
     it 'is the passing tests over the upstream total' do
       expect(tally('Alpha/wpt-fetch-one.json').share).to eq(Rational(3, 7))
