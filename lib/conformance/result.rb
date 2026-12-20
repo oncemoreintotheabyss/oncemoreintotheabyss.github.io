@@ -15,9 +15,11 @@ module Conformance
   # for a reason in `skip_reasons`), and `errata` (tests checked
   # against a corrected expectation because upstream's is wrong); a result
   # without them has none. It may also name the `spec` it measures, by its
-  # browser-specs shortname.
+  # browser-specs shortname, and count again, in `standings`, the tests whose
+  # standing differs from the spec's (`proposal`, `tentative`): each standing's
+  # `passing`, `total`, and `upstream_total`, already in the result's counts.
   Result = Data.define(:area, :errata, :errors, :expected_failures, :name, :package, :passing, :path, :revision,
-                       :skip_reasons, :skipped, :spec, :suite, :total, :upstream_total) do
+                       :skip_reasons, :skipped, :spec, :standings, :suite, :total, :upstream_total) do
     include Percent
 
     def self.read(file)
@@ -35,10 +37,16 @@ module Conformance
       data = ResultFields::COUNTS.merge(ResultFields::TEXTS).transform_values { public_send(it) }
       data['upstreamTotal'] = upstream_total if upstream_total
       data['spec'] = spec if spec
-      data.merge(runner_data).sort.to_h
+      data.merge(standings_data).merge(runner_data).sort.to_h
     end
 
     private
+
+    def standings_data
+      return {} if standings.empty?
+
+      { 'standings' => standings.transform_values { |counts| ResultFields::STANDING_COUNTS.transform_values { counts[it] } } }
+    end
 
     def runner_data
       counts = ResultFields::RUNNER_COUNTS.to_h { |key, name| [key, public_send(name)] }.select { _2.positive? }
@@ -50,6 +58,7 @@ module Conformance
   class ResultFields
     COUNTS = { 'expectedFailures' => :expected_failures, 'passing' => :passing, 'total' => :total }.freeze
     RUNNER_COUNTS = { 'errata' => :errata, 'errors' => :errors, 'skipped' => :skipped }.freeze
+    STANDING_COUNTS = { 'passing' => :passing, 'total' => :total, 'upstreamTotal' => :upstream_total }.freeze
     TEXTS = { 'area' => :area, 'name' => :name, 'package' => :package, 'path' => :path, 'revision' => :revision,
               'suite' => :suite }.freeze
 
@@ -61,7 +70,8 @@ module Conformance
     def to_h
       result = texts.merge(counts).merge(runner_counts)
       check_counts(result)
-      result.merge(skip_reasons: skip_reasons(result.fetch(:skipped)), spec:, upstream_total:)
+      result.merge(skip_reasons: skip_reasons(result.fetch(:skipped)), spec:, standings: standings(result),
+                   upstream_total:)
     end
 
     private
@@ -90,6 +100,24 @@ module Conformance
       invalid('spec must be a non-empty string') unless value.nil? || (value.is_a?(String) && !value.empty?)
 
       value
+    end
+
+    # Each standing's counts, which cannot be more than the result's own.
+    def standings(result)
+      standings = @fields.fetch('standings', {})
+      invalid('standings must map standings to counts') unless standings.is_a?(Hash)
+      whole = { passing: result.fetch(:passing), total: result.fetch(:total), upstream_total: upstream_total }
+      standings.to_h do |standing, counts|
+        parsed = standing_counts(standing, counts)
+        over = parsed.any? { |name, count| whole[name] && count > whole[name] }
+        invalid("standings #{standing} count more than the result") if over
+        [standing, parsed]
+      end
+    end
+
+    def standing_counts(standing, counts)
+      invalid("standings #{standing} must give #{STANDING_COUNTS.keys.join(', ')}") unless counts.is_a?(Hash)
+      STANDING_COUNTS.to_h { |key, name| [name, count("standings #{standing} #{key}", counts[key])] }
     end
 
     def skip_reasons(skipped)
