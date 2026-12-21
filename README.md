@@ -5,7 +5,7 @@ The website: a home page and the [browser](https://github.com/oncemoreintotheaby
 ## How it works
 
 The browser's packages commit their conformance results in `Packages/<Name>/Tests/ConformanceResults/`, beside their expected-failure lists.
-Every hour, and on every push here, the Site workflow fetches those files and builds the site from them.
+After each merge in the browser repo that changes those files, every hour, and on every push here, the Site workflow fetches them and builds the site from them.
 It deploys only when the data or this repo changed since the last deployment.
 
 ## Scripts

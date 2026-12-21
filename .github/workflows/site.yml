@@ -3,11 +3,15 @@ name: Site
 # Build the site from the browser repo's committed conformance data and
 # publish it to GitHub Pages, but only when the data or this repo changed
 # since the last deployment: each deployment carries /version.txt, the data's
-# commit and this repo's, and a run that would deploy the same two stops.
+# commit and this repo's, and a run that would deploy the same two stops. The
+# browser repo asks for a run (repository_dispatch) after each merge that
+# changes its conformance results; the hourly run is the backstop.
 
 on:
   push:
     branches: [main]
+  repository_dispatch:
+    types: [conformance-results]
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
