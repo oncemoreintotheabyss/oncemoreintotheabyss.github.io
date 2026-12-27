@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>test262 annexB · Browser conformance</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header>
+<nav class="crumbs">
+<a href="../../">Conformance</a> /
+<a href="../">JavaScript</a> /
+<strong>test262 annexB</strong>
+</nav>
+<p class="legend">
+<span class="key passing"></span> passing
+<span class="key failing"></span> failing
+<span class="key not-run"></span> not run yet
+<span class="updated">Results from <a href="https://github.com/oncemoreintotheabyss/browser/commit/5dcdfae5ddbfbb02c4f12fdc58001a0e5a177c07">2026-12-17, commit 5dcdfae</a></span>
+</p>
+</header>
+<main>
+<h1>test262 annexB</h1>
+<p class="lede">571 passing · 806 failing.<br>
+Suite <a href="https://github.com/tc39/test262/tree/44cb9212bee64bec2775f53af2c988662818eb66"><code>test262</code> at <code>44cb921</code></a> · run by JSInterpreter.</p>
+<div class="progress" title="571 passing · 806 failing"><span class="percent">41%</span><div class="bar"><span class="passing" style="width: 41.4670%"></span><span class="failing" style="width: 58.5330%"></span></div></div>
+<p class="note">Open a folder to see its files. A file lists its failing tests by name where its package keeps a list of them; passing tests are counts until each package reports every test by name.</p>
+<div class="tree">
+<details id="test-annexb" open>
+<summary><span class="name">test/annexB</span> <span class="counts">571 passing · 806 failing</span><div class="progress" title="571 passing · 806 failing"><span class="percent">41%</span><div class="bar"><span class="passing" style="width: 41.4670%"></span><span class="failing" style="width: 58.5330%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins">
+<summary><span class="name">built-ins</span> <span class="counts">196 passing · 286 failing</span><div class="progress" title="196 passing · 286 failing"><span class="percent">40%</span><div class="bar"><span class="passing" style="width: 40.6639%"></span><span class="failing" style="width: 59.3361%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-array">
+<summary><span class="name">Array</span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-array-from">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Array/from" title="Upstream source">from</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>iterator-method-emulates-undefined.js sloppy</li>
+<li>iterator-method-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-date-prototype">
+<summary><span class="name">✅ Date/prototype</span> <span class="counts">48 passing</span><div class="progress" title="48 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-date-prototype-getyear">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Date/prototype/getYear" title="Upstream source">getYear</a></span> <span class="counts">14 passing</span><div class="progress" title="14 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-date-prototype-setyear">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Date/prototype/setYear" title="Upstream source">setYear</a></span> <span class="counts">28 passing</span><div class="progress" title="28 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-date-prototype-togmtstring">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Date/prototype/toGMTString" title="Upstream source">toGMTString</a></span> <span class="counts">6 passing</span><div class="progress" title="6 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-function">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Function" title="Upstream source">Function</a></span> <span class="counts">12 passing</span><div class="progress" title="12 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-object">
+<summary><span class="name">Object</span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-object-is">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/Object/is" title="Upstream source">is</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined.js sloppy</li>
+<li>emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp" title="Upstream source">RegExp</a></span> <span class="counts">120 passing · 4 failing</span><div class="progress" title="120 passing · 4 failing"><span class="percent">96%</span><div class="bar"><span class="passing" style="width: 96.7742%"></span><span class="failing" style="width: 3.2258%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>RegExp-leading-escape-BMP.js sloppy</li>
+<li>RegExp-leading-escape-BMP.js strict</li>
+<li>RegExp-trailing-escape-BMP.js sloppy</li>
+<li>RegExp-trailing-escape-BMP.js strict</li>
+</ul>
+<details id="test-annexb-built-ins-regexp-legacy-accessors">
+<summary><span class="name">✅ legacy-accessors</span> <span class="counts">48 passing</span><div class="progress" title="48 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-regexp-legacy-accessors-index">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/index" title="Upstream source">index</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-legacy-accessors-input">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/input" title="Upstream source">input</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-legacy-accessors-lastmatch">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/lastMatch" title="Upstream source">lastMatch</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-legacy-accessors-lastparen">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/lastParen" title="Upstream source">lastParen</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-legacy-accessors-leftcontext">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/leftContext" title="Upstream source">leftContext</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-legacy-accessors-rightcontext">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/legacy-accessors/rightContext" title="Upstream source">rightContext</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-named-groups">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/named-groups" title="Upstream source">named-groups</a></span> <span class="counts">4 passing</span><div class="progress" title="4 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-prototype">
+<summary><span class="name">✅ prototype</span> <span class="counts">52 passing</span><div class="progress" title="52 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-regexp-prototype-symbol-split">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/prototype/Symbol.split" title="Upstream source">Symbol.split</a></span> <span class="counts">4 passing</span><div class="progress" title="4 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-prototype-compile">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/prototype/compile" title="Upstream source">compile</a></span> <span class="counts">46 passing</span><div class="progress" title="46 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-regexp-prototype-flags">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/RegExp/prototype/flags" title="Upstream source">flags</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype">
+<summary><span class="name">String/prototype</span> <span class="counts">16 passing · 206 failing</span><div class="progress" title="16 passing · 206 failing"><span class="percent">7%</span><div class="bar"><span class="passing" style="width: 7.2072%"></span><span class="failing" style="width: 92.7928%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-string-prototype-anchor">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/anchor" title="Upstream source">anchor</a></span> <span class="counts">0 passing · 14 failing</span><div class="progress" title="0 passing · 14 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.2.js sloppy</li>
+<li>B.2.3.2.js strict</li>
+<li>attr-tostring-err.js sloppy</li>
+<li>attr-tostring-err.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-big">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/big" title="Upstream source">big</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.3.js sloppy</li>
+<li>B.2.3.3.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-blink">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/blink" title="Upstream source">blink</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.4.js sloppy</li>
+<li>B.2.3.4.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-bold">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/bold" title="Upstream source">bold</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.5.js sloppy</li>
+<li>B.2.3.5.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-fixed">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/fixed" title="Upstream source">fixed</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.6.js sloppy</li>
+<li>B.2.3.6.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-fontcolor">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/fontcolor" title="Upstream source">fontcolor</a></span> <span class="counts">0 passing · 14 failing</span><div class="progress" title="0 passing · 14 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.7.js sloppy</li>
+<li>B.2.3.7.js strict</li>
+<li>attr-tostring-err.js sloppy</li>
+<li>attr-tostring-err.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-fontsize">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/fontsize" title="Upstream source">fontsize</a></span> <span class="counts">0 passing · 14 failing</span><div class="progress" title="0 passing · 14 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.8.js sloppy</li>
+<li>B.2.3.8.js strict</li>
+<li>attr-tostring-err.js sloppy</li>
+<li>attr-tostring-err.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-italics">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/italics" title="Upstream source">italics</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.9.js sloppy</li>
+<li>B.2.3.9.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-link">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/link" title="Upstream source">link</a></span> <span class="counts">0 passing · 14 failing</span><div class="progress" title="0 passing · 14 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.10.js sloppy</li>
+<li>B.2.3.10.js strict</li>
+<li>attr-tostring-err.js sloppy</li>
+<li>attr-tostring-err.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-match">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/match" title="Upstream source">match</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-matcher-emulates-undefined.js sloppy</li>
+<li>custom-matcher-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-matchall">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/matchAll" title="Upstream source">matchAll</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-matcher-emulates-undefined.js sloppy</li>
+<li>custom-matcher-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-replace">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/replace" title="Upstream source">replace</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-replacer-emulates-undefined.js sloppy</li>
+<li>custom-replacer-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-replaceall">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/replaceAll" title="Upstream source">replaceAll</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-replacer-emulates-undefined.js sloppy</li>
+<li>custom-replacer-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-search">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/search" title="Upstream source">search</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-searcher-emulates-undefined.js sloppy</li>
+<li>custom-searcher-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-small">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/small" title="Upstream source">small</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.11.js sloppy</li>
+<li>B.2.3.11.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-split">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/split" title="Upstream source">split</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>custom-splitter-emulates-undefined.js sloppy</li>
+<li>custom-splitter-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-strike">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/strike" title="Upstream source">strike</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.12.js sloppy</li>
+<li>B.2.3.12.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-sub">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/sub" title="Upstream source">sub</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.13.js sloppy</li>
+<li>B.2.3.13.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-substr">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/substr" title="Upstream source">substr</a></span> <span class="counts">0 passing · 30 failing</span><div class="progress" title="0 passing · 30 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.js sloppy</li>
+<li>B.2.3.js strict</li>
+<li>length-falsey.js sloppy</li>
+<li>length-falsey.js strict</li>
+<li>length-negative.js sloppy</li>
+<li>length-negative.js strict</li>
+<li>length-positive.js sloppy</li>
+<li>length-positive.js strict</li>
+<li>length-to-int-err.js sloppy</li>
+<li>length-to-int-err.js strict</li>
+<li>length-undef.js sloppy</li>
+<li>length-undef.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>start-and-length-as-numbers.js sloppy</li>
+<li>start-and-length-as-numbers.js strict</li>
+<li>start-negative.js sloppy</li>
+<li>start-negative.js strict</li>
+<li>start-to-int-err.js sloppy</li>
+<li>start-to-int-err.js strict</li>
+<li>surrogate-pairs.js sloppy</li>
+<li>surrogate-pairs.js strict</li>
+<li>this-non-obj-coerce.js sloppy</li>
+<li>this-non-obj-coerce.js strict</li>
+<li>this-to-str-err.js sloppy</li>
+<li>this-to-str-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-sup">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/sup" title="Upstream source">sup</a></span> <span class="counts">0 passing · 12 failing</span><div class="progress" title="0 passing · 12 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>B.2.3.14.js sloppy</li>
+<li>B.2.3.14.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>this-val-tostring-err.js sloppy</li>
+<li>this-val-tostring-err.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-trimleft">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/trimLeft" title="Upstream source">trimLeft</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-built-ins-string-prototype-trimright">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/String/prototype/trimRight" title="Upstream source">trimRight</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-typedarrayconstructors">
+<summary><span class="name">TypedArrayConstructors</span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-built-ins-typedarrayconstructors-from">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/TypedArrayConstructors/from" title="Upstream source">from</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>iterator-method-emulates-undefined.js sloppy</li>
+<li>iterator-method-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-built-ins-escape">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/escape" title="Upstream source">escape</a></span> <span class="counts">0 passing · 32 failing</span><div class="progress" title="0 passing · 32 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>argument_bigint.js sloppy</li>
+<li>argument_bigint.js strict</li>
+<li>argument_types.js sloppy</li>
+<li>argument_types.js strict</li>
+<li>empty-string.js sloppy</li>
+<li>empty-string.js strict</li>
+<li>escape-above-astral.js sloppy</li>
+<li>escape-above-astral.js strict</li>
+<li>escape-above.js sloppy</li>
+<li>escape-above.js strict</li>
+<li>escape-below.js sloppy</li>
+<li>escape-below.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>to-primitive-err.js sloppy</li>
+<li>to-primitive-err.js strict</li>
+<li>to-primitive-observe.js sloppy</li>
+<li>to-primitive-observe.js strict</li>
+<li>to-string-err-symbol.js sloppy</li>
+<li>to-string-err-symbol.js strict</li>
+<li>to-string-err.js sloppy</li>
+<li>to-string-err.js strict</li>
+<li>to-string-observe.js sloppy</li>
+<li>to-string-observe.js strict</li>
+<li>unmodified.js sloppy</li>
+<li>unmodified.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-built-ins-unescape">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/built-ins/unescape" title="Upstream source">unescape</a></span> <span class="counts">0 passing · 38 failing</span><div class="progress" title="0 passing · 38 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>argument_bigint.js sloppy</li>
+<li>argument_bigint.js strict</li>
+<li>argument_types.js sloppy</li>
+<li>argument_types.js strict</li>
+<li>empty-string.js sloppy</li>
+<li>empty-string.js strict</li>
+<li>four-ignore-bad-u.js sloppy</li>
+<li>four-ignore-bad-u.js strict</li>
+<li>four-ignore-end-str.js sloppy</li>
+<li>four-ignore-end-str.js strict</li>
+<li>four-ignore-non-hex.js sloppy</li>
+<li>four-ignore-non-hex.js strict</li>
+<li>four.js sloppy</li>
+<li>four.js strict</li>
+<li>length.js sloppy</li>
+<li>length.js strict</li>
+<li>name.js sloppy</li>
+<li>name.js strict</li>
+<li>not-a-constructor.js sloppy</li>
+<li>not-a-constructor.js strict</li>
+<li>prop-desc.js sloppy</li>
+<li>prop-desc.js strict</li>
+<li>to-primitive-err.js sloppy</li>
+<li>to-primitive-err.js strict</li>
+<li>to-primitive-observe.js sloppy</li>
+<li>to-primitive-observe.js strict</li>
+<li>to-string-err-symbol.js sloppy</li>
+<li>to-string-err-symbol.js strict</li>
+<li>to-string-err.js sloppy</li>
+<li>to-string-err.js strict</li>
+<li>to-string-observe.js sloppy</li>
+<li>to-string-observe.js strict</li>
+<li>two-ignore-end-str.js sloppy</li>
+<li>two-ignore-end-str.js strict</li>
+<li>two-ignore-non-hex.js sloppy</li>
+<li>two-ignore-non-hex.js strict</li>
+<li>two.js sloppy</li>
+<li>two.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language">
+<summary><span class="name">language</span> <span class="counts">375 passing · 520 failing</span><div class="progress" title="375 passing · 520 failing"><span class="percent">41%</span><div class="bar"><span class="passing" style="width: 41.8994%"></span><span class="failing" style="width: 58.1006%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-comments">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/comments" title="Upstream source">comments</a></span> <span class="counts">13 passing</span><div class="progress" title="13 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-eval-code">
+<summary><span class="name">eval-code</span> <span class="counts">0 passing · 470 failing</span><div class="progress" title="0 passing · 470 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-eval-code-direct">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/eval-code/direct" title="Upstream source">direct</a></span> <span class="counts">0 passing · 310 failing</span><div class="progress" title="0 passing · 310 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>block-decl-nostrict.js sloppy</li>
+<li>func-block-decl-eval-func-block-scoping.js sloppy</li>
+<li>func-block-decl-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-block-decl-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-block-decl-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-block-decl-eval-func-existing-fn-update.js sloppy</li>
+<li>func-block-decl-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-block-decl-eval-func-existing-var-update.js sloppy</li>
+<li>func-block-decl-eval-func-init.js sloppy</li>
+<li>func-block-decl-eval-func-no-skip-param.js sloppy</li>
+<li>func-block-decl-eval-func-no-skip-try.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-block-decl-eval-func-skip-early-err.js sloppy</li>
+<li>func-block-decl-eval-func-update.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-block-scoping.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-fn-update.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-existing-var-update.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-init.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-no-skip-param.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-no-skip-try.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-skip-early-err.js sloppy</li>
+<li>func-if-decl-else-decl-a-eval-func-update.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-block-scoping.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-fn-update.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-existing-var-update.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-init.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-no-skip-param.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-no-skip-try.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-skip-early-err.js sloppy</li>
+<li>func-if-decl-else-decl-b-eval-func-update.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-block-scoping.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-fn-update.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-existing-var-update.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-init.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-no-skip-param.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-no-skip-try.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-skip-early-err.js sloppy</li>
+<li>func-if-decl-else-stmt-eval-func-update.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-block-scoping.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-fn-update.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-existing-var-update.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-init.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-no-skip-param.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-no-skip-try.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-skip-early-err.js sloppy</li>
+<li>func-if-decl-no-else-eval-func-update.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-block-scoping.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-fn-update.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-existing-var-update.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-init.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-no-skip-param.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-no-skip-try.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-skip-early-err.js sloppy</li>
+<li>func-if-stmt-else-decl-eval-func-update.js sloppy</li>
+<li>func-switch-case-eval-func-block-scoping.js sloppy</li>
+<li>func-switch-case-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-switch-case-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-switch-case-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-switch-case-eval-func-existing-fn-update.js sloppy</li>
+<li>func-switch-case-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-switch-case-eval-func-existing-var-update.js sloppy</li>
+<li>func-switch-case-eval-func-init.js sloppy</li>
+<li>func-switch-case-eval-func-no-skip-param.js sloppy</li>
+<li>func-switch-case-eval-func-no-skip-try.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-switch-case-eval-func-skip-early-err.js sloppy</li>
+<li>func-switch-case-eval-func-update.js sloppy</li>
+<li>func-switch-dflt-eval-func-block-scoping.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-block-fn-no-init.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-block-fn-update.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-fn-no-init.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-fn-update.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-var-no-init.js sloppy</li>
+<li>func-switch-dflt-eval-func-existing-var-update.js sloppy</li>
+<li>func-switch-dflt-eval-func-init.js sloppy</li>
+<li>func-switch-dflt-eval-func-no-skip-param.js sloppy</li>
+<li>func-switch-dflt-eval-func-no-skip-try.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-block.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-for-in.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-for-of.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-for.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-switch.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err-try.js sloppy</li>
+<li>func-switch-dflt-eval-func-skip-early-err.js sloppy</li>
+<li>func-switch-dflt-eval-func-update.js sloppy</li>
+<li>global-block-decl-eval-global-block-scoping.js sloppy</li>
+<li>global-block-decl-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-fn-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-global-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-var-update.js sloppy</li>
+<li>global-block-decl-eval-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-no-skip-try.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err.js sloppy</li>
+<li>global-block-decl-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-block-scoping.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-update.js sloppy</li>
+<li>global-switch-case-eval-global-block-scoping.js sloppy</li>
+<li>global-switch-case-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-fn-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-global-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-var-update.js sloppy</li>
+<li>global-switch-case-eval-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-no-skip-try.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err.js sloppy</li>
+<li>global-switch-case-eval-global-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-block-scoping.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-fn-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-global-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-var-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-no-skip-try.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err.js sloppy</li>
+<li>global-switch-dflt-eval-global-update.js sloppy</li>
+<li>script-decl-lex-no-collision.js sloppy</li>
+<li>script-decl-lex-no-collision.js strict</li>
+<li>switch-case-decl-nostrict.js sloppy</li>
+<li>switch-dflt-decl-nostrict.js sloppy</li>
+<li>var-env-lower-lex-catch-non-strict.js sloppy</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-eval-code-indirect">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/eval-code/indirect" title="Upstream source">indirect</a></span> <span class="counts">0 passing · 160 failing</span><div class="progress" title="0 passing · 160 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>global-block-decl-eval-global-block-scoping.js sloppy</li>
+<li>global-block-decl-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-fn-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-global-update.js sloppy</li>
+<li>global-block-decl-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-block-decl-eval-global-existing-var-update.js sloppy</li>
+<li>global-block-decl-eval-global-init.js sloppy</li>
+<li>global-block-decl-eval-global-no-skip-try.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-block-decl-eval-global-skip-early-err.js sloppy</li>
+<li>global-block-decl-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-decl-a-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-decl-b-eval-global-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-init.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-else-stmt-eval-global-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-block-scoping.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-init.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-decl-no-else-eval-global-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-block-scoping.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-fn-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-global-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-existing-var-update.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-init.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-no-skip-try.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-skip-early-err.js sloppy</li>
+<li>global-if-stmt-else-decl-eval-global-update.js sloppy</li>
+<li>global-switch-case-eval-global-block-scoping.js sloppy</li>
+<li>global-switch-case-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-fn-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-global-update.js sloppy</li>
+<li>global-switch-case-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-switch-case-eval-global-existing-var-update.js sloppy</li>
+<li>global-switch-case-eval-global-init.js sloppy</li>
+<li>global-switch-case-eval-global-no-skip-try.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-switch-case-eval-global-skip-early-err.js sloppy</li>
+<li>global-switch-case-eval-global-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-block-scoping.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-block-fn-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-block-fn-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-fn-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-fn-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-global-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-non-enumerable-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-var-no-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-existing-var-update.js sloppy</li>
+<li>global-switch-dflt-eval-global-init.js sloppy</li>
+<li>global-switch-dflt-eval-global-no-skip-try.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-block.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for-in.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for-of.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-for.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-switch.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err-try.js sloppy</li>
+<li>global-switch-dflt-eval-global-skip-early-err.js sloppy</li>
+<li>global-switch-dflt-eval-global-update.js sloppy</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-expressions">
+<summary><span class="name">expressions</span> <span class="counts">20 passing · 23 failing</span><div class="progress" title="20 passing · 23 failing"><span class="percent">46%</span><div class="bar"><span class="passing" style="width: 46.5116%"></span><span class="failing" style="width: 53.4884%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-expressions-assignment">
+<summary><span class="name">assignment</span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-expressions-assignment-dstr">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/assignment/dstr" title="Upstream source">dstr</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>array-pattern-emulates-undefined.js sloppy</li>
+<li>array-pattern-emulates-undefined.js strict</li>
+<li>object-pattern-emulates-undefined.js sloppy</li>
+<li>object-pattern-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-assignmenttargettype">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/assignmenttargettype" title="Upstream source">assignmenttargettype</a></span> <span class="counts">0 passing · 7 failing</span><div class="progress" title="0 passing · 7 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>callexpression-as-for-in-lhs.js sloppy</li>
+<li>callexpression-as-for-of-lhs.js sloppy</li>
+<li>callexpression-in-compound-assignment.js sloppy</li>
+<li>callexpression-in-postfix-update.js sloppy</li>
+<li>callexpression-in-prefix-update.js sloppy</li>
+<li>callexpression.js sloppy</li>
+<li>cover-callexpression-and-asyncarrowhead.js sloppy</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-coalesce">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/coalesce" title="Upstream source">coalesce</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined.js sloppy</li>
+<li>emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-conditional">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/conditional" title="Upstream source">conditional</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-does-not-equals">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/does-not-equals" title="Upstream source">does-not-equals</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-equals">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/equals" title="Upstream source">equals</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-logical-and">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/logical-and" title="Upstream source">logical-and</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-logical-assignment">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/logical-assignment" title="Upstream source">logical-assignment</a></span> <span class="counts">4 passing · 2 failing</span><div class="progress" title="4 passing · 2 failing"><span class="percent">66%</span><div class="bar"><span class="passing" style="width: 66.6667%"></span><span class="failing" style="width: 33.3333%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined-coalesce.js sloppy</li>
+<li>emulates-undefined-coalesce.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-logical-not">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/logical-not" title="Upstream source">logical-not</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-logical-or">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/logical-or" title="Upstream source">logical-or</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-strict-does-not-equals">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/strict-does-not-equals" title="Upstream source">strict-does-not-equals</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined.js sloppy</li>
+<li>emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-strict-equals">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/strict-equals" title="Upstream source">strict-equals</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined.js sloppy</li>
+<li>emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-template-literal">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/template-literal" title="Upstream source">template-literal</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-typeof">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/typeof" title="Upstream source">typeof</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-expressions-yield">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/expressions/yield" title="Upstream source">yield</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>star-iterable-return-emulates-undefined-throws-when-called.js sloppy</li>
+<li>star-iterable-return-emulates-undefined-throws-when-called.js strict</li>
+<li>star-iterable-throw-emulates-undefined-throws-when-called.js sloppy</li>
+<li>star-iterable-throw-emulates-undefined-throws-when-called.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-function-code">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/function-code" title="Upstream source">function-code</a></span> <span class="counts">153 passing · 6 failing</span><div class="progress" title="153 passing · 6 failing"><span class="percent">96%</span><div class="bar"><span class="passing" style="width: 96.2264%"></span><span class="failing" style="width: 3.7736%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>block-decl-func-skip-arguments.js sloppy</li>
+<li>if-decl-else-decl-a-func-block-scoping.js sloppy</li>
+<li>if-decl-else-decl-b-func-block-scoping.js sloppy</li>
+<li>if-decl-else-stmt-func-block-scoping.js sloppy</li>
+<li>if-decl-no-else-func-block-scoping.js sloppy</li>
+<li>if-stmt-else-decl-func-block-scoping.js sloppy</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-global-code">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/global-code" title="Upstream source">global-code</a></span> <span class="counts">148 passing · 5 failing</span><div class="progress" title="148 passing · 5 failing"><span class="percent">96%</span><div class="bar"><span class="passing" style="width: 96.7320%"></span><span class="failing" style="width: 3.2680%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>if-decl-else-decl-a-global-block-scoping.js sloppy</li>
+<li>if-decl-else-decl-b-global-block-scoping.js sloppy</li>
+<li>if-decl-else-stmt-global-block-scoping.js sloppy</li>
+<li>if-decl-no-else-global-block-scoping.js sloppy</li>
+<li>if-stmt-else-decl-global-block-scoping.js sloppy</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-literals">
+<summary><span class="name">✅ literals</span> <span class="counts">16 passing</span><div class="progress" title="16 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-literals-regexp">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/literals/regexp" title="Upstream source">regexp</a></span> <span class="counts">16 passing</span><div class="progress" title="16 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-statements">
+<summary><span class="name">statements</span> <span class="counts">25 passing · 16 failing</span><div class="progress" title="25 passing · 16 failing"><span class="percent">60%</span><div class="bar"><span class="passing" style="width: 60.9756%"></span><span class="failing" style="width: 39.0244%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-statements-class">
+<summary><span class="name">class</span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-statements-class-subclass">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/class/subclass" title="Upstream source">subclass</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>superclass-emulates-undefined.js sloppy</li>
+<li>superclass-emulates-undefined.js strict</li>
+<li>superclass-prototype-emulates-undefined.js sloppy</li>
+<li>superclass-prototype-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-statements-const">
+<summary><span class="name">const</span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<details id="test-annexb-language-statements-const-dstr">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/const/dstr" title="Upstream source">dstr</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>array-pattern-emulates-undefined.js sloppy</li>
+<li>array-pattern-emulates-undefined.js strict</li>
+<li>object-pattern-emulates-undefined.js sloppy</li>
+<li>object-pattern-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+</div>
+</details>
+
+<details id="test-annexb-language-statements-for-await-of">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/for-await-of" title="Upstream source">for-await-of</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>iterator-close-return-emulates-undefined-throws-when-called.js sloppy</li>
+<li>iterator-close-return-emulates-undefined-throws-when-called.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-statements-for-in">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/for-in" title="Upstream source">for-in</a></span> <span class="counts">12 passing</span><div class="progress" title="12 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-statements-for-of">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/for-of" title="Upstream source">for-of</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>iterator-close-return-emulates-undefined-throws-when-called.js sloppy</li>
+<li>iterator-close-return-emulates-undefined-throws-when-called.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-statements-function">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/function" title="Upstream source">function</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>default-parameters-emulates-undefined.js sloppy</li>
+<li>default-parameters-emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-statements-if">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/if" title="Upstream source">if</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-statements-labeled">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/labeled" title="Upstream source">labeled</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="test-annexb-language-statements-switch">
+<summary><span class="name"><a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/switch" title="Upstream source">switch</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>emulates-undefined.js sloppy</li>
+<li>emulates-undefined.js strict</li>
+</ul>
+</div>
+</details>
+
+<details id="test-annexb-language-statements-try">
+<summary><span class="name">✅ <a href="https://github.com/tc39/test262/blob/44cb9212bee64bec2775f53af2c988662818eb66/test/annexB/language/statements/try" title="Upstream source">try</a></span> <span class="counts">10 passing</span><div class="progress" title="10 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Conformance · Browser conformance</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+      <nav class="crumbs">
+        <strong>Conformance</strong>
+      </nav>
+
+      <p class="legend">
+        <span class="key passing"></span> passing
+        <span class="key failing"></span> failing
+        <span class="key not-run"></span> not run yet
+        <span class="updated">
+          Results from
+          <a href="https://github.com/oncemoreintotheabyss/browser/commit/5dcdfae5ddbfbb02c4f12fdc58001a0e5a177c07">
+            2026-12-17, commit 5dcdfae
+          </a>
+        </span>
+      </p>
+    </header>
+
+    <main>
+      <h1>How much of the web's standards the engine passes</h1>
+
+      <p class="lede">
+        Each area counts the standards' own published tests:
+        web-platform-tests, test262, html5lib, Unicode's test files, and others.
+        Upstream is every test those suites have for the area, run here or not.
+        Pick an area to see its specs and every file.
+      </p>
+
+      <table class="specs">
+        <thead>
+          <tr>
+            <th>Area</th>
+            <th class="number">Passing</th>
+            <th class="number">Upstream</th>
+            <th class="size">Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td><a href="css/">CSS</a></td>
+            <td class="number">24,825</td>
+            <td class="number">42,407</td>
+            <td class="size">
+              <div class="progress" title="24,825 passing · 734 failing · 16,848 not run yet">
+                <span class="percent">58%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 58.5399%"></span>
+                  <span class="failing" style="width: 1.7308%"></span>
+                  <span class="not-run" style="width: 39.7293%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><a href="encoding/">Encoding</a></td>
+            <td class="number">1,139,393</td>
+            <td class="number">1,140,089</td>
+            <td class="size">
+              <div class="progress" title="1,139,393 passing · 9 failing · 687 not run yet">
+                <span class="percent">99%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 99.9390%"></span>
+                  <span class="failing" style="width: 0.0008%"></span>
+                  <span class="not-run" style="width: 0.0603%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><a href="html/">HTML</a></td>
+            <td class="number">10,955</td>
+            <td class="number">10,982</td>
+            <td class="size">
+              <div class="progress" title="10,955 passing · 22 failing · 5 not run yet">
+                <span class="percent">99%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 99.7541%"></span>
+                  <span class="failing" style="width: 0.2003%"></span>
+                  <span class="not-run" style="width: 0.0455%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><a href="javascript/">JavaScript</a></td>
+            <td class="number">143,259</td>
+            <td class="number">281,206</td>
+            <td class="size">
+              <div class="progress" title="143,259 passing · 16,759 failing · 121,188 not run yet">
+                <span class="percent">50%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 50.9445%"></span>
+                  <span class="failing" style="width: 5.9597%"></span>
+                  <span class="not-run" style="width: 43.0958%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><a href="networking/">Networking</a></td>
+            <td class="number">68,817</td>
+            <td class="number">84,983</td>
+            <td class="size">
+              <div class="progress" title="68,817 passing · 1,381 failing · 14,785 not run yet">
+                <span class="percent">80%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 80.9774%"></span>
+                  <span class="failing" style="width: 1.6250%"></span>
+                  <span class="not-run" style="width: 17.3976%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td>✅ <a href="text/">Text</a></td>
+            <td class="number">881,286</td>
+            <td class="number">881,286</td>
+            <td class="size">
+              <div class="progress" title="881,286 passing">
+                <span class="percent">100%</span>
+                <div class="bar">
+                  <span class="passing" style="width: 100.0000%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><a href="url/">URL</a></td>
+            <td class="number">10,112</td>
+            <td class="number">10,986</td>
+            <td class="size">
+              <div class="progress" title="10,112 passing · 9 failing · 865 not run yet">
+                <span class="percent">92%</span>
+
+                <div class="bar">
+                  <span class="passing" style="width: 92.0444%"></span>
+                  <span class="failing" style="width: 0.0819%"></span>
+                  <span class="not-run" style="width: 7.8737%"></span>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>
