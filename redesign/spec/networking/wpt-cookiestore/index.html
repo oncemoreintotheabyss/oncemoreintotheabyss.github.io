@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wpt cookiestore · Browser conformance</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header>
+<nav class="crumbs">
+<a href="../../">Conformance</a> /
+<a href="../">Networking</a> /
+<strong>wpt cookiestore</strong>
+</nav>
+<p class="legend">
+<span class="key passing"></span> passing
+<span class="key failing"></span> failing
+<span class="key not-run"></span> not run yet
+<span class="updated">Results from <a href="https://github.com/oncemoreintotheabyss/browser/commit/5dcdfae5ddbfbb02c4f12fdc58001a0e5a177c07">2026-12-17, commit 5dcdfae</a></span>
+</p>
+</header>
+<main>
+<h1>wpt cookiestore</h1>
+<p class="lede">153 passing · 80 failing · 41 not run yet.<br>
+Suite <a href="https://github.com/web-platform-tests/wpt/tree/81d7e265a21b36ca4e752e6359d2024d8fffba78"><code>wpt</code> at <code>81d7e26</code></a> · run by Cookies.</p>
+<div class="progress" title="153 passing · 80 failing · 41 not run yet"><span class="percent">55%</span><div class="bar"><span class="passing" style="width: 55.8394%"></span><span class="failing" style="width: 29.1971%"></span><span class="not-run" style="width: 14.9635%"></span></div></div>
+<p class="note">Open a folder to see its files. A file lists its failing tests by name where its package keeps a list of them; passing tests are counts until each package reports every test by name.</p>
+<div class="tree">
+<details id="cookiestore" open>
+<summary><span class="name">cookiestore</span> <span class="counts">153 passing · 80 failing · 41 not run yet</span><div class="progress" title="153 passing · 80 failing · 41 not run yet"><span class="percent">55%</span><div class="bar"><span class="passing" style="width: 55.8394%"></span><span class="failing" style="width: 29.1971%"></span><span class="not-run" style="width: 14.9635%"></span></div></div></summary>
+<div class="inside">
+<details id="cookiestore-change-eventhandler-for-already-expired-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_already_expired.https.window.js" title="Upstream source">change_eventhandler_for_already_expired.https.window.js</a></span> <span class="counts">0 passing · 3 failing</span><div class="progress" title="0 passing · 3 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>CookieStore setting already-expired cookie should not be observed</li>
+<li>CookieStore setting already-expired partitioned cookie should not be observed</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-attribute-change-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_attribute_change.https.window.js" title="Upstream source">change_eventhandler_for_attribute_change.https.window.js</a></span> <span class="counts">0 passing · 6 failing</span><div class="progress" title="0 passing · 6 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>CookieStore change from expires to no expires should be observed</li>
+<li>CookieStore change from no expires to expires should be observed</li>
+<li>CookieStore change of expires only should be observed</li>
+<li>CookieStore change of sameSite only should be observed</li>
+<li>document.cookie change of Secure only should be observed</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-document-cookie-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_document_cookie.https.window.js" title="Upstream source">change_eventhandler_for_document_cookie.https.window.js</a></span> <span class="counts">0 passing · 7 failing</span><div class="progress" title="0 passing · 7 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>CookieStore agrees with document.cookie on encoding non-ASCII cookies</li>
+<li>CookieStore set/overwrite/delete observed by document.cookie</li>
+<li>document.cookie agrees with CookieStore on encoding non-ASCII cookies</li>
+<li>document.cookie duplicate cookie should not be observed by CookieStore</li>
+<li>document.cookie set already-expired cookie should not be observed by CookieStore</li>
+<li>document.cookie set/overwrite/delete observed by CookieStore</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-http-cookie-and-set-cookie-headers-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_http_cookie_and_set_cookie_headers.https.window.js" title="Upstream source">change_eventhandler_for_http_cookie_and_set_cookie_headers.https.window.js</a></span> <span class="counts">0 passing · 8 failing</span><div class="progress" title="0 passing · 8 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>Binary HTTP set/overwrite/delete observed in CookieStore</li>
+<li>CookieStore agreed with HTTP headers agree on encoding non-ASCII cookies</li>
+<li>CookieStore set/overwrite/delete observed in HTTP headers</li>
+<li>HTTP duplicate cookie should not be observed by CookieStore</li>
+<li>HTTP headers agreed with CookieStore on encoding non-ASCII cookies</li>
+<li>HTTP set already-expired cookie should not be observed by CookieStore</li>
+<li>HTTP set/overwrite/delete observed in CookieStore</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-no-change-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_no_change.https.window.js" title="Upstream source">change_eventhandler_for_no_change.https.window.js</a></span> <span class="counts">0 passing · 3 failing</span><div class="progress" title="0 passing · 3 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>CookieStore duplicate cookie should not be observed</li>
+<li>CookieStore duplicate partitioned cookie should not be observed</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-no-name-and-no-value-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_no_name_and_no_value.https.window.js" title="Upstream source">change_eventhandler_for_no_name_and_no_value.https.window.js</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>Verify behavior of no-name and no-value cookies.</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-no-name-equals-in-value-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_no_name_equals_in_value.https.window.js" title="Upstream source">change_eventhandler_for_no_name_equals_in_value.https.window.js</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>Verify that attempting to set a cookie with no name and with &#39;=&#39; in the value does not work.</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-change-eventhandler-for-no-name-multiple-values-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/change_eventhandler_for_no_name_multiple_values.https.window.js" title="Upstream source">change_eventhandler_for_no_name_multiple_values.https.window.js</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>Verify behavior of multiple no-name cookies</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookielistitem-attributes-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieListItem_attributes.https.any.js" title="Upstream source">cookieListItem_attributes.https.any.js</a></span> <span class="counts">0 passing · 10 not run yet</span><div class="progress" title="0 passing · 10 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookielistitem-attributes-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieListItem_attributes.https.window.js" title="Upstream source">cookieListItem_attributes.https.window.js</a></span> <span class="counts">0 passing · 11 failing</span><div class="progress" title="0 passing · 11 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>CookieListItem - cookieStore.set defaults with name and value in options</li>
+<li>CookieListItem - cookieStore.set defaults with positional name and value</li>
+<li>CookieListItem - cookieStore.set does not add / to path if it does not end with /</li>
+<li>CookieListItem - cookieStore.set with domain set to the current hostname</li>
+<li>CookieListItem - cookieStore.set with expires set to a Date 10 years in the future</li>
+<li>CookieListItem - cookieStore.set with expires set to a timestamp 10 years in the future</li>
+<li>CookieListItem - cookieStore.set with path set to the current directory</li>
+<li>CookieListItem - cookieStore.set with sameSite set to lax</li>
+<li>CookieListItem - cookieStore.set with sameSite set to none</li>
+<li>CookieListItem - cookieStore.set with sameSite set to strict</li>
+<li>Test max-age attribute over the 400 days</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestoremanager-getsubscriptions-empty-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStoreManager_getSubscriptions_empty.https.any.js" title="Upstream source">cookieStoreManager_getSubscriptions_empty.https.any.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>getSubscriptions returns an empty array when there are no subscriptions</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestoremanager-getsubscriptions-multiple-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStoreManager_getSubscriptions_multiple.https.any.js" title="Upstream source">cookieStoreManager_getSubscriptions_multiple.https.any.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>getSubscriptions returns a subscription passed to subscribe</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestoremanager-getsubscriptions-single-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStoreManager_getSubscriptions_single.https.any.js" title="Upstream source">cookieStoreManager_getSubscriptions_single.https.any.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>getSubscriptions returns a subscription passed to subscribe</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-delete-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_delete.sub.https.html" title="Upstream source">cookieStore_delete.sub.https.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-delete-arguments-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_delete_arguments.https.any.js" title="Upstream source">cookieStore_delete_arguments.https.any.js</a></span> <span class="counts">18 passing</span><div class="progress" title="18 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-delete-basic-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_delete_basic.https.any.js" title="Upstream source">cookieStore_delete_basic.https.any.js</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-delete-domain-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_delete_domain.sub.https.html" title="Upstream source">cookieStore_delete_domain.sub.https.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-event-arguments-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_event_arguments.https.window.js" title="Upstream source">cookieStore_event_arguments.https.window.js</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>CookieChangeEvent construction with changed and deleted cookie lists</li>
+<li>CookieChangeEvent construction with changed cookie list</li>
+<li>CookieChangeEvent construction with default arguments</li>
+<li>CookieChangeEvent construction with deleted cookie list</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-event-basic-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_event_basic.https.window.js" title="Upstream source">cookieStore_event_basic.https.window.js</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>cookieStore fires change event for cookie set by cookieStore.set()</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-event-delete-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_event_delete.https.window.js" title="Upstream source">cookieStore_event_delete.https.window.js</a></span> <span class="counts">0 passing · 3 failing</span><div class="progress" title="0 passing · 3 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>cookieStore does not fire change events for non-existing expired cookies</li>
+<li>cookieStore fires change event for cookie deleted by cookieStore.delete()</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-event-overwrite-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_event_overwrite.https.window.js" title="Upstream source">cookieStore_event_overwrite.https.window.js</a></span> <span class="counts">0 passing · 2 failing</span><div class="progress" title="0 passing · 2 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>cookieStore fires change event for cookie overwritten by cookieStore.set()</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-getall-arguments-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_getAll_arguments.https.any.js" title="Upstream source">cookieStore_getAll_arguments.https.any.js</a></span> <span class="counts">11 passing · 1 failing</span><div class="progress" title="11 passing · 1 failing"><span class="percent">91%</span><div class="bar"><span class="passing" style="width: 91.6667%"></span><span class="failing" style="width: 8.3333%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>cookieStore.getAll with absolute different url in options</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-getall-multiple-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_getAll_multiple.https.any.js" title="Upstream source">cookieStore_getAll_multiple.https.any.js</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-getall-set-basic-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_getAll_set_basic.https.any.js" title="Upstream source">cookieStore_getAll_set_basic.https.any.js</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-getall-set-creation-url-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_getAll_set_creation_url.https.any.js" title="Upstream source">cookieStore_getAll_set_creation_url.https.any.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>cookieStore.set and cookieStore.getAll use the creation url</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-arguments-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_arguments.https.any.js" title="Upstream source">cookieStore_get_arguments.https.any.js</a></span> <span class="counts">11 passing · 1 failing</span><div class="progress" title="11 passing · 1 failing"><span class="percent">91%</span><div class="bar"><span class="passing" style="width: 91.6667%"></span><span class="failing" style="width: 8.3333%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>cookieStore.get with absolute different url in options</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-delete-basic-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_delete_basic.https.any.js" title="Upstream source">cookieStore_get_delete_basic.https.any.js</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-across-frames-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_across_frames.https.html" title="Upstream source">cookieStore_get_set_across_frames.https.html</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-across-origins-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_across_origins.sub.https.html" title="Upstream source">cookieStore_get_set_across_origins.sub.https.html</a></span> <span class="counts">0 passing · 4 not run yet</span><div class="progress" title="0 passing · 4 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-basic-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_basic.https.any.js" title="Upstream source">cookieStore_get_set_basic.https.any.js</a></span> <span class="counts">1 passing</span><div class="progress" title="1 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-creation-url-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_creation_url.https.any.js" title="Upstream source">cookieStore_get_set_creation_url.https.any.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>cookieStore.set and cookieStore.get use the creation url</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-creation-url-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_creation_url.sub.https.html" title="Upstream source">cookieStore_get_set_creation_url.sub.https.html</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-get-set-ordering-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_get_set_ordering.https.any.js" title="Upstream source">cookieStore_get_set_ordering.https.any.js</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-in-detached-frame-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_in_detached_frame.https.html" title="Upstream source">cookieStore_in_detached_frame.https.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-opaque-origin-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_opaque_origin.https.html" title="Upstream source">cookieStore_opaque_origin.https.html</a></span> <span class="counts">0 passing · 3 not run yet</span><div class="progress" title="0 passing · 3 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-arguments-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_arguments.https.any.js" title="Upstream source">cookieStore_set_arguments.https.any.js</a></span> <span class="counts">54 passing</span><div class="progress" title="54 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-domain-parsing-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_domain_parsing.sub.https.html" title="Upstream source">cookieStore_set_domain_parsing.sub.https.html</a></span> <span class="counts">0 passing · 3 not run yet</span><div class="progress" title="0 passing · 3 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-domain-parsing-tentative-sub-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_domain_parsing.tentative.sub.https.html" title="Upstream source">cookieStore_set_domain_parsing.tentative.sub.https.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-limit-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_limit.https.any.js" title="Upstream source">cookieStore_set_limit.https.any.js</a></span> <span class="counts">10 passing</span><div class="progress" title="10 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-maxage-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_maxAge.https.window.js" title="Upstream source">cookieStore_set_maxAge.https.window.js</a></span> <span class="counts">2 passing · 3 failing</span><div class="progress" title="2 passing · 3 failing"><span class="percent">40%</span><div class="bar"><span class="passing" style="width: 40.0000%"></span><span class="failing" style="width: 60.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>cookieStore.set fails with both maxAge and expires</li>
+<li>cookieStore.set with maxAge set to zero, cookie change event not dispatched</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-set-path-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_set_path.https.window.js" title="Upstream source">cookieStore_set_path.https.window.js</a></span> <span class="counts">1 passing · 3 failing</span><div class="progress" title="1 passing · 3 failing"><span class="percent">25%</span><div class="bar"><span class="passing" style="width: 25.0000%"></span><span class="failing" style="width: 75.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>CookieListItem - cookieStore.set with empty string path defaults to current URL</li>
+<li>CookieListItem - cookieStore.set with empty string path in a document whose default path is &quot;/&quot;</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-special-names-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_special_names.https.any.js" title="Upstream source">cookieStore_special_names.https.any.js</a></span> <span class="counts">37 passing</span><div class="progress" title="37 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-subscribe-arguments-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_subscribe_arguments.https.any.js" title="Upstream source">cookieStore_subscribe_arguments.https.any.js</a></span> <span class="counts">0 passing · 5 failing</span><div class="progress" title="0 passing · 5 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>CookieStore.unsubscribe is idempotent</li>
+<li>cookieStore.subscribe is idempotent</li>
+<li>cookieStore.subscribe with empty option</li>
+<li>cookieStore.subscribe with invalid url path in option</li>
+<li>cookieStore.subscribe without name or url in options</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-cookiestore-subscriptions-empty-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/cookieStore_subscriptions_empty.https.window.js" title="Upstream source">cookieStore_subscriptions_empty.https.window.js</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Newly registered and activated service worker has no subscriptions</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-encoding-https-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/encoding.https.any.js" title="Upstream source">encoding.https.any.js</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-httponly-cookies-https-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/httponly_cookies.https.window.js" title="Upstream source">httponly_cookies.https.window.js</a></span> <span class="counts">0 passing · 5 failing</span><div class="progress" title="0 passing · 5 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>(harness)</li>
+<li>HttpOnly cookies are not deleted/overwritten</li>
+<li>HttpOnly cookies are not observed</li>
+<li>HttpOnly cookies can not be set by CookieStore</li>
+<li>HttpOnly cookies can not be set by document.cookie</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-idlharness-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/idlharness.https.any.js" title="Upstream source">idlharness.https.any.js</a></span> <span class="counts">0 passing · 1 failing · 1 not run yet</span><div class="progress" title="0 passing · 1 failing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 50.0000%"></span><span class="not-run" style="width: 50.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>idl_test setup</li>
+</ul>
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiestore-cross-origin-https-sub-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookieStore_cross_origin.https.sub.html" title="Upstream source">serviceworker_cookieStore_cross_origin.https.sub.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiestore-subscriptions-reset-https-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookieStore_subscriptions_reset.https.html" title="Upstream source">serviceworker_cookieStore_subscriptions_reset.https.html</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-already-expired-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_already_expired.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_already_expired.https.any.js</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-mismatched-subscription-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_mismatched_subscription.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_mismatched_subscription.https.any.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-multiple-subscriptions-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_multiple_subscriptions.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_multiple_subscriptions.https.any.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-no-change-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_no_change.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_no_change.https.any.js</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-overlapping-subscriptions-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_overlapping_subscriptions.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_overlapping_subscriptions.https.any.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-cookiechange-eventhandler-single-subscription-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_cookiechange_eventhandler_single_subscription.https.any.js" title="Upstream source">serviceworker_cookiechange_eventhandler_single_subscription.https.any.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cookiestore-serviceworker-oncookiechange-eventhandler-single-subscription-https-any-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cookiestore/serviceworker_oncookiechange_eventhandler_single_subscription.https.any.js" title="Upstream source">serviceworker_oncookiechange_eventhandler_single_subscription.https.any.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+
+</main>
+</body>
+</html>

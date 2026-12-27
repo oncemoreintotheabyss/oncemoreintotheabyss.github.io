@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wpt cors · Browser conformance</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header>
+<nav class="crumbs">
+<a href="../../">Conformance</a> /
+<a href="../">Networking</a> /
+<strong>wpt cors</strong>
+</nav>
+<p class="legend">
+<span class="key passing"></span> passing
+<span class="key failing"></span> failing
+<span class="key not-run"></span> not run yet
+<span class="updated">Results from <a href="https://github.com/oncemoreintotheabyss/browser/commit/5dcdfae5ddbfbb02c4f12fdc58001a0e5a177c07">2026-12-17, commit 5dcdfae</a></span>
+</p>
+</header>
+<main>
+<h1>wpt cors</h1>
+<p class="lede">298 passing · 61 failing · 11 not run yet.<br>
+Suite <a href="https://github.com/web-platform-tests/wpt/tree/81d7e265a21b36ca4e752e6359d2024d8fffba78"><code>wpt</code> at <code>81d7e26</code></a> · run by Fetch.</p>
+<div class="progress" title="298 passing · 61 failing · 11 not run yet"><span class="percent">80%</span><div class="bar"><span class="passing" style="width: 80.5405%"></span><span class="failing" style="width: 16.4865%"></span><span class="not-run" style="width: 2.9730%"></span></div></div>
+<p class="note">Open a folder to see its files. A file lists its failing tests by name where its package keeps a list of them; passing tests are counts until each package reports every test by name.</p>
+<div class="tree">
+<details id="cors" open>
+<summary><span class="name">cors</span> <span class="counts">298 passing · 61 failing · 11 not run yet</span><div class="progress" title="298 passing · 61 failing · 11 not run yet"><span class="percent">80%</span><div class="bar"><span class="passing" style="width: 80.5405%"></span><span class="failing" style="width: 16.4865%"></span><span class="not-run" style="width: 2.9730%"></span></div></div></summary>
+<div class="inside">
+<details id="cors-304-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/304.htm" title="Upstream source">304.htm</a></span> <span class="counts">0 passing · 4 failing</span><div class="progress" title="0 passing · 4 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>A 304 can change Access-Control-Allow-Origin</li>
+<li>A 304 can contract Access-Control-Expose-Headers</li>
+<li>A 304 can expand Access-Control-Expose-Headers</li>
+<li>A 304 response with no CORS headers inherits from the stored response</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-access-control-expose-headers-parsing-window-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/access-control-expose-headers-parsing.window.js" title="Upstream source">access-control-expose-headers-parsing.window.js</a></span> <span class="counts">16 passing</span><div class="progress" title="16 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-basic-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/basic.htm" title="Upstream source">basic.htm</a></span> <span class="counts">12 passing</span><div class="progress" title="12 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-client-hint-request-headers-2-tentative-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/client-hint-request-headers-2.tentative.htm" title="Upstream source">client-hint-request-headers-2.tentative.htm</a></span> <span class="counts">0 passing · 1 failing</span><div class="progress" title="0 passing · 1 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Client hint headers are simple headers</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-client-hint-request-headers-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/client-hint-request-headers.htm" title="Upstream source">client-hint-request-headers.htm</a></span> <span class="counts">8 passing</span><div class="progress" title="8 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-cors-safelisted-request-header-any-js">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/cors-safelisted-request-header.any.js" title="Upstream source">cors-safelisted-request-header.any.js</a></span> <span class="counts">49 passing</span><div class="progress" title="49 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-credentials-flag-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/credentials-flag.htm" title="Upstream source">credentials-flag.htm</a></span> <span class="counts">13 passing · 2 failing</span><div class="progress" title="13 passing · 2 failing"><span class="percent">86%</span><div class="bar"><span class="passing" style="width: 86.6667%"></span><span class="failing" style="width: 13.3333%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Don&#39;t obey Set-Cookie when withCredentials=false</li>
+<li>Don&#39;t send cookie part 2</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-image-tainting-in-cross-origin-iframe-sub-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/image-tainting-in-cross-origin-iframe.sub.html" title="Upstream source">image-tainting-in-cross-origin-iframe.sub.html</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-late-upload-events-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/late-upload-events.htm" title="Upstream source">late-upload-events.htm</a></span> <span class="counts">2 passing</span><div class="progress" title="2 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-origin-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/origin.htm" title="Upstream source">origin.htm</a></span> <span class="counts">57 passing · 7 failing</span><div class="progress" title="57 passing · 7 failing"><span class="percent">89%</span><div class="bar"><span class="passing" style="width: 89.0625%"></span><span class="failing" style="width: 10.9375%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Allow origin: *</li>
+<li>Allow origin: [tab]*</li>
+<li>Allow origin: [tab]http://web-platform.test:8000</li>
+<li>Allow origin: _*__</li>
+<li>Allow origin: _http://web-platform.test:8000</li>
+<li>Allow origin: _http://web-platform.test:8000___[tab]_</li>
+<li>Allow origin: http://web-platform.test:8000</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-preflight-cache-partitioning-sub-window-js">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/preflight-cache-partitioning.sub.window.js" title="Upstream source">preflight-cache-partitioning.sub.window.js</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-preflight-cache-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/preflight-cache.htm" title="Upstream source">preflight-cache.htm</a></span> <span class="counts">0 passing · 6 not run yet</span><div class="progress" title="0 passing · 6 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-preflight-failure-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/preflight-failure.htm" title="Upstream source">preflight-failure.htm</a></span> <span class="counts">37 passing</span><div class="progress" title="37 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-redirect-origin-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/redirect-origin.htm" title="Upstream source">redirect-origin.htm</a></span> <span class="counts">25 passing · 18 failing</span><div class="progress" title="25 passing · 18 failing"><span class="percent">58%</span><div class="bar"><span class="passing" style="width: 58.1395%"></span><span class="failing" style="width: 41.8605%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>local (*) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>local (*) to remote (http://web-platform.test:8000), expect origin=http://web-platform.test:8000</li>
+<li>local (http://web-platform.test:8000) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>local (http://web-platform.test:8000) to remote (http://web-platform.test:8000), expect origin=http://web-platform.test:8000</li>
+<li>local (none) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>local (null) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>remote (*) to local (*), expect origin=null</li>
+<li>remote (*) to local (null), expect origin=null</li>
+<li>remote (*) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>remote (*) to remote (http://web-platform.test:8000), expect origin=http://web-platform.test:8000</li>
+<li>remote (*) to remote2 (*), expect origin=null</li>
+<li>remote (*) to remote2 (null), expect origin=null</li>
+<li>remote (http://web-platform.test:8000) to local (*), expect origin=null</li>
+<li>remote (http://web-platform.test:8000) to local (null), expect origin=null</li>
+<li>remote (http://web-platform.test:8000) to remote (*), expect origin=http://web-platform.test:8000</li>
+<li>remote (http://web-platform.test:8000) to remote (http://web-platform.test:8000), expect origin=http://web-platform.test:8000</li>
+<li>remote (http://web-platform.test:8000) to remote2 (*), expect origin=null</li>
+<li>remote (http://web-platform.test:8000) to remote2 (null), expect origin=null</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-redirect-preflight-2-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/redirect-preflight-2.htm" title="Upstream source">redirect-preflight-2.htm</a></span> <span class="counts">1 passing · 1 failing</span><div class="progress" title="1 passing · 1 failing"><span class="percent">50%</span><div class="bar"><span class="passing" style="width: 50.0000%"></span><span class="failing" style="width: 50.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Same-origin custom-header request, redirect to cross-origin succeeds after doing a preflight</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-redirect-preflight-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/redirect-preflight.htm" title="Upstream source">redirect-preflight.htm</a></span> <span class="counts">0 passing · 5 failing</span><div class="progress" title="0 passing · 5 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Should allow redirect 301 after succesful (200) preflight</li>
+<li>Should allow redirect 302 after succesful (200) preflight</li>
+<li>Should allow redirect 303 after succesful (200) preflight</li>
+<li>Should allow redirect 307 after succesful (200) preflight</li>
+<li>Should allow redirect 308 after succesful (200) preflight</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-redirect-userinfo-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/redirect-userinfo.htm" title="Upstream source">redirect-userinfo.htm</a></span> <span class="counts">4 passing · 2 failing</span><div class="progress" title="4 passing · 2 failing"><span class="percent">66%</span><div class="bar"><span class="passing" style="width: 66.6667%"></span><span class="failing" style="width: 33.3333%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Allow redirect without userinfo (:@ is trimmed during URL parsing)</li>
+<li>Allow redirect without userinfo (@ is trimmed during URL parsing)</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-remote-origin-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/remote-origin.htm" title="Upstream source">remote-origin.htm</a></span> <span class="counts">0 passing · 1 not run yet</span><div class="progress" title="0 passing · 1 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-request-headers-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/request-headers.htm" title="Upstream source">request-headers.htm</a></span> <span class="counts">6 passing</span><div class="progress" title="6 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-response-headers-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/response-headers.htm" title="Upstream source">response-headers.htm</a></span> <span class="counts">0 passing · 17 failing</span><div class="progress" title="0 passing · 17 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>getAllResponseHeaders: don&#39;t expose x-nonexposed</li>
+<li>getResponse: don&#39;t expose x-nonexposed</li>
+<li>getResponseHeader: Cache-Control: readable by default</li>
+<li>getResponseHeader: Combined testing of cors response headers</li>
+<li>getResponseHeader: Content-Language: readable by default</li>
+<li>getResponseHeader: Content-Length: readable by default</li>
+<li>getResponseHeader: Content-Type: readable by default</li>
+<li>getResponseHeader: Don&#39;t trim whitespace</li>
+<li>getResponseHeader: Expires: readable by default</li>
+<li>getResponseHeader: Expose Access-Control-Expose-Headers (x-custom-header-comma)</li>
+<li>getResponseHeader: Expose second Access-Control-Expose-Headers (x-second-expose)</li>
+<li>getResponseHeader: Exposed server field readable (Date)</li>
+<li>getResponseHeader: Last-Modified: readable by default</li>
+<li>getResponseHeader: Pragma: readable by default</li>
+<li>getResponseHeader: Server: unreadable by default</li>
+<li>getResponseHeader: X-Powered-By: unreadable by default</li>
+<li>getResponseHeader: x-custom-header bytes</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-script-304-html">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/script-304.html" title="Upstream source">script-304.html</a></span> <span class="counts">0 passing · 2 not run yet</span><div class="progress" title="0 passing · 2 not run yet"><span class="percent">0%</span><div class="bar"><span class="not-run" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-simple-requests-ch-tentative-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/simple-requests-ch.tentative.htm" title="Upstream source">simple-requests-ch.tentative.htm</a></span> <span class="counts">0 passing · 3 failing</span><div class="progress" title="0 passing · 3 failing"><span class="percent">0%</span><div class="bar"><span class="failing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>No preflight GET and {&quot;save-data&quot;:&quot;on&quot;,&quot;device-memory&quot;:&quot;2.0&quot;,&quot;dpr&quot;:&quot;3.0&quot;,&quot;width&quot;:&quot;1200&quot;,&quot;viewport-width&quot;:&quot;1300&quot;,&quot;rtt&quot;:&quot;1&quot;,&quot;downlink&quot;:&quot;1.0&quot;,&quot;ect&quot;:&quot;2g&quot;}</li>
+<li>No preflight HEAD and {&quot;save-data&quot;:&quot;on&quot;,&quot;device-memory&quot;:&quot;2.0&quot;,&quot;dpr&quot;:&quot;3.0&quot;,&quot;width&quot;:&quot;1200&quot;,&quot;viewport-width&quot;:&quot;1300&quot;,&quot;rtt&quot;:&quot;1&quot;,&quot;downlink&quot;:&quot;1.0&quot;,&quot;ect&quot;:&quot;2g&quot;}</li>
+<li>No preflight POST and {&quot;save-data&quot;:&quot;on&quot;,&quot;device-memory&quot;:&quot;2.0&quot;,&quot;dpr&quot;:&quot;3.0&quot;,&quot;width&quot;:&quot;1200&quot;,&quot;viewport-width&quot;:&quot;1300&quot;,&quot;rtt&quot;:&quot;1&quot;,&quot;downlink&quot;:&quot;1.0&quot;,&quot;ect&quot;:&quot;2g&quot;}</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-simple-requests-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/simple-requests.htm" title="Upstream source">simple-requests.htm</a></span> <span class="counts">24 passing</span><div class="progress" title="24 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-status-async-htm">
+<summary><span class="name"><a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/status-async.htm" title="Upstream source">status-async.htm</a></span> <span class="counts">23 passing · 1 failing</span><div class="progress" title="23 passing · 1 failing"><span class="percent">95%</span><div class="bar"><span class="passing" style="width: 95.8333%"></span><span class="failing" style="width: 4.1667%"></span></div></div></summary>
+<div class="inside">
+<ul class="failing">
+<li>Status on POST 200</li>
+</ul>
+</div>
+</details>
+
+<details id="cors-status-preflight-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/status-preflight.htm" title="Upstream source">status-preflight.htm</a></span> <span class="counts">16 passing</span><div class="progress" title="16 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+<details id="cors-status-htm">
+<summary><span class="name">✅ <a href="https://github.com/web-platform-tests/wpt/blob/81d7e265a21b36ca4e752e6359d2024d8fffba78/cors/status.htm" title="Upstream source">status.htm</a></span> <span class="counts">5 passing</span><div class="progress" title="5 passing"><span class="percent">100%</span><div class="bar"><span class="passing" style="width: 100.0000%"></span></div></div></summary>
+<div class="inside">
+</div>
+</details>
+
+</div>
+</details>
+
+</div>
+
+</main>
+</body>
+</html>
