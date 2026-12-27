@@ -1,165 +1,715 @@
-<!DOCTYPE html>
+<doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Conformance · Browser conformance</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Department of Standards and Compliance</title>
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
   </head>
 
   <body>
-    <header>
-      <nav class="crumbs">
-        <strong>Conformance</strong>
-      </nav>
+    <header class="container-fluid">
+      <div class="row mt-10 mb-5">
+        <div class="col">
+          <nav class="crumbs">
+            <a href="../index.html" class="fs-5">Browser</a>
+            🌐
+          </nav>
+        </div>
 
-      <p class="legend">
-        <span class="key passing"></span> passing
-        <span class="key failing"></span> failing
-        <span class="key not-run"></span> not run yet
-        <span class="updated">
-          Results from
-          <a href="https://github.com/oncemoreintotheabyss/browser/commit/5dcdfae5ddbfbb02c4f12fdc58001a0e5a177c07">
-            2026-12-17, commit 5dcdfae
-          </a>
-        </span>
-      </p>
+        <div class="col">
+          <div class="text-end">
+            <a href="gh-5dcdfae...c07" class="text-decoration-none">
+              <abbr title="gh-5dcdfae...c07" class="badge badge-subtle theme-primary text-decoration-none">
+                5dcdfae
+              </abbr>
+            </a>
+
+            <a href="gh-5dcdfae...c07">
+              <time>2026-12-17</time>
+            </a>
+          </div>
+        </div>
+      </div>
     </header>
 
-    <main>
-      <h1>How much of the web's standards the engine passes</h1>
+    <main class="container-fluid mb-12">
+      <h1 class="fw-light mb-5">Department of Standards &amp; Compliance</h1>
 
-      <p class="lede">
-        Each area counts the standards' own published tests:
-        web-platform-tests, test262, html5lib, Unicode's test files, and others.
-        Upstream is every test those suites have for the area, run here or not.
-        Pick an area to see its specs and every file.
-      </p>
+      <div id="accessibility">
+        <a class="theme-inverse text-decoration-none" href="accessibility">
+          <div class="progress-stacked" style="height: 3rem;">
+            <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+              <div class="progress-bar bg-success py-3"></div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+              <div class="progress-bar bg-muted-danger"></div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+              <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+              <div class="progress-bar bg-subtle-secondary"></div>
+            </div>
+          </div>
 
-      <table class="specs">
-        <thead>
-          <tr>
-            <th>Area</th>
-            <th class="number">Passing</th>
-            <th class="number">Upstream</th>
-            <th class="size">Status</th>
-          </tr>
-        </thead>
+          <div class="row m-0" style="margin-top: -3rem">
+            <h2 class="col-10 fw-normal p-1">Accessibility</h2>
+            <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+          </div>
+        </a>
+      </div>
 
-        <tbody>
-          <tr>
-            <td><a href="css/">CSS</a></td>
-            <td class="number">24,825</td>
-            <td class="number">42,407</td>
-            <td class="size">
-              <div class="progress" title="24,825 passing · 734 failing · 16,848 not run yet">
-                <span class="percent">58%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 58.5399%"></span>
-                  <span class="failing" style="width: 1.7308%"></span>
-                  <span class="not-run" style="width: 39.7293%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+      <div id="animation">
+        <a class="theme-inverse text-decoration-none" href="animation">
 
-          <tr>
-            <td><a href="encoding/">Encoding</a></td>
-            <td class="number">1,139,393</td>
-            <td class="number">1,140,089</td>
-            <td class="size">
-              <div class="progress" title="1,139,393 passing · 9 failing · 687 not run yet">
-                <span class="percent">99%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 99.9390%"></span>
-                  <span class="failing" style="width: 0.0008%"></span>
-                  <span class="not-run" style="width: 0.0603%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
 
-          <tr>
-            <td><a href="html/">HTML</a></td>
-            <td class="number">10,955</td>
-            <td class="number">10,982</td>
-            <td class="size">
-              <div class="progress" title="10,955 passing · 22 failing · 5 not run yet">
-                <span class="percent">99%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 99.7541%"></span>
-                  <span class="failing" style="width: 0.2003%"></span>
-                  <span class="not-run" style="width: 0.0455%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Animation</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
 
-          <tr>
-            <td><a href="javascript/">JavaScript</a></td>
-            <td class="number">143,259</td>
-            <td class="number">281,206</td>
-            <td class="size">
-              <div class="progress" title="143,259 passing · 16,759 failing · 121,188 not run yet">
-                <span class="percent">50%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 50.9445%"></span>
-                  <span class="failing" style="width: 5.9597%"></span>
-                  <span class="not-run" style="width: 43.0958%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+      <div id="core">
+        <a class="theme-inverse text-decoration-none" href="core">
 
-          <tr>
-            <td><a href="networking/">Networking</a></td>
-            <td class="number">68,817</td>
-            <td class="number">84,983</td>
-            <td class="size">
-              <div class="progress" title="68,817 passing · 1,381 failing · 14,785 not run yet">
-                <span class="percent">80%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 80.9774%"></span>
-                  <span class="failing" style="width: 1.6250%"></span>
-                  <span class="not-run" style="width: 17.3976%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
 
-          <tr>
-            <td>✅ <a href="text/">Text</a></td>
-            <td class="number">881,286</td>
-            <td class="number">881,286</td>
-            <td class="size">
-              <div class="progress" title="881,286 passing">
-                <span class="percent">100%</span>
-                <div class="bar">
-                  <span class="passing" style="width: 100.0000%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Core</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
 
-          <tr>
-            <td><a href="url/">URL</a></td>
-            <td class="number">10,112</td>
-            <td class="number">10,986</td>
-            <td class="size">
-              <div class="progress" title="10,112 passing · 9 failing · 865 not run yet">
-                <span class="percent">92%</span>
+      <div id="css">
+        <a class="theme-inverse text-decoration-none" href="css">
 
-                <div class="bar">
-                  <span class="passing" style="width: 92.0444%"></span>
-                  <span class="failing" style="width: 0.0819%"></span>
-                  <span class="not-run" style="width: 7.8737%"></span>
-                </div>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">CSS</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="debugging-and-reporting">
+        <a class="theme-inverse text-decoration-none" href="debugging-and-reporting">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Debugging and reporting</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="devices-and-sensors">
+        <a class="theme-inverse text-decoration-none" href="devices-and-sensors">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Devices and sensors</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="encoding">
+        <a class="theme-inverse text-decoration-none" href="encoding">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Encoding</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="events">
+        <a class="theme-inverse text-decoration-none" href="events">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Events</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="forms-and-editing">
+        <a class="theme-inverse text-decoration-none" href="forms-and-editing">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Forms and editing</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="graphics-and-typography">
+        <a class="theme-inverse text-decoration-none" href="graphics-and-typography">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Graphics and typography</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="http-and-networking">
+        <a class="theme-inverse text-decoration-none" href="http-and-networking">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">HTTP and networking</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="javascript">
+        <a class="theme-inverse text-decoration-none" href="javascript">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">JavaScript</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="machine learning">
+        <a class="theme-inverse text-decoration-none" href="machine learning">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Machine learning</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="media">
+        <a class="theme-inverse text-decoration-none" href="media">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Media</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="mixed reality">
+        <a class="theme-inverse text-decoration-none" href="mixed reality">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Mixed reality</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="payments-and-identity">
+        <a class="theme-inverse text-decoration-none" href="payments-and-identity">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Payments and identity</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="performance">
+        <a class="theme-inverse text-decoration-none" href="performance">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Performance</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="platform interaction">
+        <a class="theme-inverse text-decoration-none" href="platform interaction">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Platform interaction</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="real-time communication">
+        <a class="theme-inverse text-decoration-none" href="real-time communication">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Real-time communication</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="security-and-privacy">
+        <a class="theme-inverse text-decoration-none" href="security-and-privacy">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Security and privacy</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="storage-and-files">
+        <a class="theme-inverse text-decoration-none" href="storage-and-files">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Storage and files</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="testing-and-automation">
+        <a class="theme-inverse text-decoration-none" href="testing-and-automation">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Testing and automation</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="text">
+        <a class="theme-inverse text-decoration-none" href="text">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Text</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="url">
+        <a class="theme-inverse text-decoration-none" href="url">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">URL</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="webassembly">
+        <a class="theme-inverse text-decoration-none" href="webassembly">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">WebAssembly</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="webgl-and-webgpu">
+        <a class="theme-inverse text-decoration-none" href="webgl-and-webgpu">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">WebGL and WebGPU</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+        </a>
+      </div>
+
+      <div id="workers-and-offline">
+        <a class="theme-inverse text-decoration-none" href="workers-and-offline">
+
+        <div class="progress-stacked" style="height: 3rem;">
+          <div class="progress" role="progressbar" aria-label="Passing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%; height: 3rem;">
+            <div class="progress-bar bg-success"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Failing" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-danger"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Errata" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%;  height: 3rem;">
+            <div class="progress-bar bg-muted-warning progress-bar-striped"></div>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Incomplete" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%;  height: 3rem;">
+            <div class="progress-bar bg-subtle-secondary"></div>
+          </div>
+        </div>
+
+        <div class="row m-0" style="margin-top: -3rem">
+          <h2 class="col-10 fw-normal p-1">Workers and offline</h2>
+          <b class="col-2 fw-normal p-1 h2 text-end">97%</b>
+        </div>
+      </div>
+
     </main>
   </body>
 </html>
